@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-05T07:42:00.569355+00:00",
+  "checked_at_utc": "2026-12-05T17:12:03.586057+00:00",
   "method": "Google News RSS headline screening (unverified)",
   "sports": {
     "nba": {
@@ -17,6 +17,26 @@
           "published_at": "2026-12-04T23:03:00+00:00"
         },
         {
+          "title": "Kyrie Irving joins Mavericks' growing injury list in NBA Cup quarterfinal loss to Spurs - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT0swUUxpc3E3enJ4WmNwbGhnbUswU3N4RU42UzB2VmhIdm5CalAwRzNxX1N5Y2RkMzFTWmg4d1dtUWR5UGNUM1JDdFdUOGlRTjJkSUxKdWZXTXRKOVU5QktsZ0VOakhqZXdWZE9XN2hrTmNKdnNwWFNjTDBuNGxmdHRaNG9aQlhfNFVnR19nd0pkZkk?oc=5",
+          "published_at": "2026-12-05T12:00:00+00:00"
+        },
+        {
+          "title": "Cade Cunningham (right knee tendinopathy) has been ruled out for the Detroit Pistons' NBA Cup quarterfinal against the Boston Celtics on Saturday. See link below ⬇️ 📸 Lon Horwedel, IMAGN IMAGES via Reuters - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVk9aMF92bXdjNkhzY3NOLV9KcXR5NVNOcV9SRFdidjg0QWItTlBpM1F6LWFxX052RjE1VDJKeTZFUHRpRzBaVms2QlJxSExYVU9LYlFFN0U4X2Q4aUxma01YaUVja2ZZaUliaEROeXdyN01UdUQyMS1jMVp6eUFKZ2xNOG9jbnVWeURoNnpSR3FnWTdWVG9USktYYkZwTF9Gc2c0Wm5PVG9IbUJDTjhJSjJ5cmVFM3A2bnJxQjdsMGVQVV81UnJSaWplSjFNRVhDMll3WWVld25ETTUtMk9R?oc=5",
+          "published_at": "2026-12-05T12:00:17+00:00"
+        },
+        {
+          "title": "According to the NBA Injury Report, six Memphis … - HoopsHype",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRGVONGpHQVV0YmFhdGRNTXlqbjZxdDhNMDEtMWs2aW1LUVE0Y1h5RllmSVpXVlR2WHZOdkVoaWlkMFdVNDJpaGl5R2FnRVZrYW9VVnkydU1SNjlEdi13LXhCVE5ZRy1NN0ZYVGtMeFhxWXRpd3VMZFlFQUdYRVg0NDRYaVNYSHkwZzlLS2ItbWdQQzZ2YjJvTzRyN0NnVFRhTEdNZUs2Y0xVa29QZU42cUM1YWMxRlZiN1dqYg?oc=5",
+          "published_at": "2026-12-05T08:51:00+00:00"
+        },
+        {
+          "title": "Cade Cunningham Out For NBA Cup Game Versus Celtics - RealGM",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcmh5aDV4OUZua2VTaHNsZkJkUEtEWm1xdFdmdDA5OVRzWWVHQVpQMmZxRE5qTVNtcEJJMWRDOU1aUkdQT2M1ZS1TMHltZ2lUeGtrSVBvTHFBb3BjXzJpaHVfSTgwQ1o0ZWJsV3F1LUJGZ01nN0hLZzdQcUFvbGFxWWlPWHZWdHpSaXZmaGl3V2xVT1RRWTZ3TEN1LVg?oc=5",
+          "published_at": "2026-12-05T07:38:00+00:00"
+        },
+        {
           "title": "Mavericks Starter on Injury Report Ahead of NBA Cup Quarterfinals vs. Spurs - Sports Illustrated",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNa2Y5TW04aFBvbk5wYWp3TnlXcVdkVGpxNDJYVmRHZkdROWRkeHV5SjBSTVVScXFCZVFReFZDSXdnTl9sWnpkUHh1a0RScFU3Mi1OS3lvdEJ3MmpTanZ4VXFueFh3NWdRQVVQZERvdEgzX0NQZzR6MUVlWnVzV19Nc0t2QkpEYjM0aEJ2cnhLYVk1ZGh0WkRJT1lYY1FhNmlVSTVodjQzbWxEaWZ1R0xTWG5uVWUxUnZuQlYzemtTNzBZY3Y2VzZZbGpkR2NiejdEMm9tZ0N3?oc=5",
           "published_at": "2026-12-04T21:57:49+00:00"
@@ -25,26 +45,6 @@
           "title": "Lillard Out, Holiday Questionable to Play in NBA Cup Quarterfinals - Blazer's Edge",
           "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNN0pMdFZ1Q3R0WU1yZndkR0E0d1BTM0RFc0hLMTNLcVR5dV80S0k0cERlVHJ6WjhlclRGa25URE9PNnc2UmFDVW5oal8xUVZlNEpDb1VzQk9BNnJ1emttaDM2WVl4dzlLN1REVUpkZHdSR3dpZzF5ajhwTnRwdnN3UG9idHZESWNXZXpjRnBHZnZjT0M1cHpDQmJCRnR0eFY2R216OGpxLWdkNjhGZmotNmpNNENFcm5IV210bDRjRjI4SVhTbThsQnZyUFh4OHgyZ3U3QzB6M1pHQjd1OGVhSkVUS3d1c0VKcjZSQVJrdVJ5dlktVjRLd0lLbw?oc=5",
           "published_at": "2026-12-05T02:04:00+00:00"
-        },
-        {
-          "title": "Cade Cunningham injury report: Pistons star out vs Celtics in NBA Cup - Detroit Free Press",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZVV0STlQOFpRS3NQTEtmZEJKdE10OVNycm8wN1c5RmF4SUJSZmFwTGNHYXlfMlAwOTZNemJZVUdtNUthU1BBbUFET054NmtDVDhHdklhUGc1aTZmT1JMOGdQM2U0LWR1RDl0QUliWEFSM01DUGIyWVU2RGIwOXpueTFIa3ptZWRFODlaR21ycXVrSmxWMy1GRkVMOXQxMHRnMHlfaTZlRXdsV1hNWFZxM2VpZ0dhVnF0cHVIZkRpWVM2WlN1UzlabHI2T2hZeEc1TXk0LWVKSQ?oc=5",
-          "published_at": "2026-12-04T23:08:00+00:00"
-        },
-        {
-          "title": "Pistons' Cade Cunningham out for NBA Cup game against Celtics - The Detroit News",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVzZBbGxfWHlGRlNRU2l0WFY4ZndkV1NSTmxObElBRzBOR3B0RWVsclF0b1k3NTNXNHBxbzB4TzdhY3dhcGF0QlVsWUZZZ3R3RFh5a1podTdJNEUweG1BaEd5ZGYtZzJqV3B5ZDJjTnpJdmJhQU05R1NjUTVjTVJrZDZRYUNwZXFiUjl2ZG0wNUt3bVR6ZWI0ZXdaUC1rYS1XN0Jhak82SnFDRTZRUHNwZ09TN2VTS3o3eElRakJBMzE4eFF1QlFIR2Y1SHc3RmxOLWZF?oc=5",
-          "published_at": "2026-12-04T22:59:00+00:00"
-        },
-        {
-          "title": "Pistons make Cade Cunningham injury decision for NBA Cup game vs. Celtics - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQXhLRDNNTnJQNWhZZGRtc2RUa25vYXJsdFpabUtZcXJhRjFzQzZZVzFCc09vdVRMb3JrMzFuMU0wQXN2QXFJbHp6M0ZEaU9XS2lGa0xkSVg0Xy1QUW5UXzFvYWVfcTVNeFJwaEhZSFJfYkgzeVdyb0U4aUViM2dvaGwwVjNsdmNqc29CbVg0Qm1RQjJ3MHZR?oc=5",
-          "published_at": "2026-12-04T23:48:59+00:00"
-        },
-        {
-          "title": "Injured Pistons rookie upgraded ahead of NBA Cup quarterfinal, Cunningham out again - MLive.com",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMHRnSWJIbHpYVkJpYTAxZVhtV2JnanFVZFFtZHBJS2xjdlI4WnJwLVh5ekRQaU9jV0xERXJtVFQxaFN2V0c1b3FtaEZoZEtfWG01ZXpCNUUwUVI1blpQdlNMZXZmU3VZTmFvWUhxYnNMZF9EeDdyY1g4Yk9QbjhzQ1FSMkZ5YkxCWFNST0pHWmZ0a0FMSUZ4NVdpdmNpaWgzZi0yZlVDNEFJM2Fwa1A2LUx6dXJDSk1nUTJTeGNqblhNU2s?oc=5",
-          "published_at": "2026-12-05T00:31:00+00:00"
         }
       ],
       "note": "Headlines are leads, not confirmed team news or P2 FORCE triggers."
@@ -58,39 +58,39 @@
           "published_at": "2026-12-05T01:36:44+00:00"
         },
         {
-          "title": "NFL Weather Today: Forecast & Betting Impact for Every Game - Sharp Football Analysis",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TLUJ1eFZUd21RNHh4U213eV9uQm1MTGxvaGNMT2hJOUV5SlQtVnhpSURyUElINmNVSUpEd21SWmVsUjJvRk5BMlZtbVg2cFVwWFVsNW1EMEpGWVRhTmFLSmVNaEtJb1F5c1FSTHpOcXFvOVNM?oc=5",
-          "published_at": "2026-12-05T01:46:55+00:00"
-        },
-        {
-          "title": "NFL predictions: Weather could make Titans-Redskins matchup messy - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcUtVQWVEWlYzQnZRbVQ4U2xLWGViS1Q1bk9WN3VmdDIzYllIbmo1OUg0VHFBRWFlcngzWnVrdVNCSjZkUFh2MWU4VHN5TVdVUE4yNzJsZlpkalNFbWhPRWllRUtnaUN0cWQ2TDBHaWpCTmVSMWNMbUkwLUpubExSbFFtb2VXYTIwb0c2b1NEMWlUbk0?oc=5",
-          "published_at": "2026-12-04T22:43:58+00:00"
-        },
-        {
           "title": "Joe Burrow, Brock Purdy, NFL Injury Statuses and Fantasy Impact for Week 13 - Bleacher Report",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVi1mdjNnS1EySE8wbC15YXRpclFMaF9DTFVmQUx4U0ZwMzA4dDJiQlYzdkhDS3M4clBaLWN1LWdvU3FLUGhaNGF6Q2ZOeDlodDF4M2pMUnZDY05QQk1kM1J1M0pWblJvMm9LWml4cEh1b3dITmUtVGl5c0pHanlZZ0ZKWXNBMGc2OFBwNnJxV3RXeGhxYnFhVGIwYTlyRU5tSGloQ0tWLUdyaDkwcFNoMG53Q3A?oc=5",
           "published_at": "2026-12-04T22:07:43+00:00"
         },
         {
-          "title": "Former NFL quarterback Jay Cutler works on his belts for the Dodge celebrity race here at Five Flags Speedway in Pensacola. @NASCARONFOX @NFLonFOX - X",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44NXJWTjJITWp4VmFvbF9sNFEwekFZYm0tTFpxWTZFYl9hRkdtTkVwak9aZzZiSUtmOVBPYVBqSE81S3c0Rk0xTHJxc3JxT1EyMjlERVVJdEtEeGFiSURmN1M1Tll5SlIwWjJ4Sg?oc=5",
-          "published_at": "2026-12-04T23:09:50+00:00"
+          "title": "Why is Denver Broncos quarterback Bo Nix struggling this season? | 'The NFL Report' - NFL.com",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaDBDS25kbWRYQkxiZTBUTWV2RVdva2xXaGc4U08tNHprUV9CSjY4SExrZlNoWm16c0tDQV9sSVFRUE5DNkl0R2NjYlZpaXhfbXlhNTBjWE9XS1VrNno4NHpaMEhmaUt3T2hVenFONDlKUEx4ZzhrVkkxMGc5RThIY1F5cng?oc=5",
+          "published_at": "2026-12-05T13:22:22+00:00"
         },
         {
-          "title": "Final Vikings Against Panthers Injury Report for Week 13 of 2026 - Vikings.com",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTjNkQndTRjVCNUsybk5yakEyR19oVHZPeDFjSGFHY3d3aUNkXzJ1UjZfRndYdVR2OWZZd2VqdkpCelIxd0p0Z2Y0WkRtWWhkbHlfYnlSUXNtYVZ3TUZTMlZaWEpjOGRYeXZ2SFhiS2JjZmFxZF9ORFEyc04yZ1kwdQ?oc=5",
-          "published_at": "2026-12-04T22:14:01+00:00"
+          "title": "Sportsbook Insiders: Do Cold-Weather Teams Have Advantage in NFL Odds? Denver vs. Miami Spread Moves in Week 13 - Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeDVUaU81eGFaNFpkM19Scml1Z3ZEQ09uYmZ1Nm9KcEUtcWtBY0FIckt5eW5ZMExLbXctOUF2NlZvaTlfbmdZWkxSZF8wYTRWMk4tWG9fSlBiQXdrZFFSV3M1c0RDQWxrU2xyaG16clZvRFhXaUt2cHc0amFKd1JCWnVxd3lpclRvSW5md1NUNU5qZ2RtUjZPY29QeVRaa2s1aWFZV0JNMmt5MTNBdFBtVXRlMV94UERDbUhRd29ZTTU1T2lvOUFRcC1iSXduLUhXSUFIeXpZdGlYTnlvYnRVeFJB?oc=5",
+          "published_at": "2026-12-05T14:30:00+00:00"
         },
         {
-          "title": "2026 NFL Week 13 Player Props: Injury-Based Picks and Analysis - Sports Injury Central",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4enlQTldYekFmTkNvZWpWb0NfZTZLWVloQmZkelA1eGVsLXY0VVZQWU0wcUVodVp0OE9sSXhzdmduQTFUaTc5RnFJV0VWM1diekxEQVdrYk02ZXFUWm1tS1RFTkVrY2hnQ29GMWRRQTY1Zkx4cElN?oc=5",
-          "published_at": "2026-12-05T04:08:32+00:00"
+          "title": "Tailgate forecast: College title games, rainy NFL Sunday - The Weather Channel",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbm43MU1tcnpiWmZRdW0zV2RCUnFmb1dob3hvZUR1MFE0SXV2ZWYwWHNiajBaWUhXWUxfZHVVTjN2WDYwU1N5YllCbWgtUXZUMy12TVcxS1FDdkgyUjc2bGpFMkpDZmZkdmZoZUVGanFnTFk0czV4UFoxLVRxcmZiV1NLRGlVYXkzS0dYZF9zdVlRMlpCcndrR1VtSmpWZmc?oc=5",
+          "published_at": "2026-12-05T12:24:00+00:00"
         },
         {
-          "title": "NFL Injury Report 2026 Ahead of Sunday's Week 13 Games: Michael Penix Jr., Malik Nabers - Fantasy Alarm",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0ZVNVdfY2VmZE9fVTBSV0tJMFoxTzJ1UFVYbmlsNGMtT0VnbzVuOHlZTUpZNWhfQXp3b2ZCcTR3Qm5FWGVXcnA3OHRGY0tKLXgwQXU1ZUZqUTM5dlBObkpldzdYVzRpWHo3UzVaZHNWQmdnMUJLSXN1c2NZWEhIbzhwZExOLXZMVWIxT1pnSVp0Rjd1M3M0X2NFMlJRYUhNNmdxMXZ5THlDTzUzTEczS2xncXFzNzlLTW5Ub09Jd0g3U1ZURkJtXzQtSDZrQQ?oc=5",
-          "published_at": "2026-12-04T21:57:51+00:00"
+          "title": "Investigation into NFL quarterback Jalen Hurts blood clot diagnosis - WBIR",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNE42T1ZrdklhTFdJRVpwdzUwWWdob3NkU01LRUI2VlU2YnhBT1p4bUszeGZjOFVwM1VPWnc0YkJ6ZVpPeUlrVTc2UmJNTm1NRnlKcEZELVJFUGFFaXBJQUt1UnEzTDZzMWhrYlFKXzhOcHBvRzRJUENqT3lHZHdwNjVVbVQxX3Z6SUstM0dVcWhSX0VQdTlPMHE2M2hwQXNJMlFKSGhpcFFmNkducjNiT2tuYnctY1loUm9UUzFVQXlIZEZfS25ITkxjYzh4NFNHWlF3OHpJUVRzcExlZ1E?oc=5",
+          "published_at": "2026-12-05T12:11:00+00:00"
+        },
+        {
+          "title": "Weather could have major impact on Commanders’ Week 13 game vs Titans - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVlRtWjllWWNVUXJEaldZUEJNTzJCa082OE1OVWN3YXh3QkhiWlFtMjMxZG9JYnJaLW5YUFlEUjlQOVJWZ2wyMEtuVExmVnp1aEUtUjBxcmd2QXVWaDdWVFU4UkdTT2hrQWlhV2h1TFRmYkdjYmM4blpwTlNuSzJWMTUzYllSVmJlUUVISjk2YjVYWTdm?oc=5",
+          "published_at": "2026-12-05T12:04:18+00:00"
+        },
+        {
+          "title": "NFL predictions: Weather could make Titans-Redskins matchup messy - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcUtVQWVEWlYzQnZRbVQ4U2xLWGViS1Q1bk9WN3VmdDIzYllIbmo1OUg0VHFBRWFlcngzWnVrdVNCSjZkUFh2MWU4VHN5TVdVUE4yNzJsZlpkalNFbWhPRWllRUtnaUN0cWQ2TDBHaWpCTmVSMWNMbUkwLUpubExSbFFtb2VXYTIwb0c2b1NEMWlUbk0?oc=5",
+          "published_at": "2026-12-04T22:43:58+00:00"
         }
       ],
       "note": "Headlines are leads, not confirmed team news or P2 FORCE triggers."
@@ -98,6 +98,16 @@
     "nhl": {
       "status": "HEADLINES_UNVERIFIED",
       "articles": [
+        {
+          "title": "Wild Join Exclusive Group in NHL History Following Jesper Wallstedt's Goalie Goal - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT2RrRXhrS1IxWFJ4YlEzWTVjdEV0Rkl0bVpZa240YVBJclk3ZmdxZXB1LVZUektvQVFsejc0ZnZ0TFJEbWdWX3plNUZQbHhacTRyU2lMcWR3ejFSYW1HR1kzQkJhcnVOUW5tT25yWk9idGllWVpjYUpsQkxBdmZod01PT3VJaXRlRlVPdA?oc=5",
+          "published_at": "2026-12-05T13:21:07+00:00"
+        },
+        {
+          "title": "Wild's Jesper Wallstedt becomes 19th NHL goalie to score a goal - Bedford Gazette",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN19VaUlGUHZ1eHJjTmdpUS13RWRYTjFUMUdwR2JselMtNHVteUJzTkRWQVowakRGRHFjYzFDSmx1dW1RMlJjVkQwQi1Yd29YWGE0T1NwSGxySk1xdnlvQmZFbzR1TE1CdE5GNWEzdEN4bnI2Ulc5Ylg4bG4yZU1jbEZ6TDNVdGFabGxVblBkNVdtbW0xOG1oWWp6SEdvalZOenA4X1lhdkxtSG9BWHRHOE5IX2xqSzdHQm1JZnV4THVUT2E2LVB1azh6NmVBalFHSnJSQmxEVEs4TEJzMW1Ic3laMWd1S1Uz?oc=5",
+          "published_at": "2026-12-05T10:00:00+00:00"
+        },
         {
           "title": "Projected Lineup: Dec. 4 vs. Chicago | St. Louis Blues - NHL.com",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZSW5MR1QtRXdEN1hqazY0YzM3d3RnbXJaUENBUW91dGEwTHM2NjdlYVNaYUJHNWV6S0puSjV6SUZxMi0zdlZSQmFHTE9jUWF2RWY2dmJUVGVPYVBKTzRMS290NEhFN1c2RE9tQWdhcFVmdw?oc=5",
@@ -109,19 +119,9 @@
           "published_at": "2026-12-04T09:05:46+00:00"
         },
         {
-          "title": "PREVIEW: Carlsson Returns to Lineup as Ducks Take On Kraken | Anaheim Ducks - NHL.com",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb19wQXNpS2RHdzQ5WXFxX0ZfMDVfQW5GRnp3aW5fTGhWLUdqZ25lTF9HaUVfU0pSSkl2YW10ODNwczNzY1VvT05jdWZka0NJRmxfN1NOdUJEWVBZMWc0QVlJMWg1Mm5Sbjhkd2JieEhZY2lqV2JSMnZodGVHMzRQWks0dzdjYXpGWW5lVXkxODJHZU0?oc=5",
-          "published_at": "2026-12-04T21:10:08+00:00"
-        },
-        {
-          "title": "Starting Lineup Read - NHL.com",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tQnF0NG5BSmNkY3JoMkRIQ0dZQmJUSWJldHlIdEF0VVBJem9yMUx0bHcxQ1dXYUxFalVjaXJhTTdJZ18yQkN5LVNZdTRJWDVSSEh3MTNWVHlKaHN3MVNKVzhpMm5aeVRDZ1k5emJPNlQ4bFBmNWc?oc=5",
-          "published_at": "2026-12-05T02:53:38+00:00"
-        },
-        {
-          "title": "Sabres at Canucks | How to watch, lineup notes, and storylines - NHL.com",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeUJoMHpxZUhBcmpKN21kb3I3V1RLcm8wazlzTjNFcnVSSjN5YVk2SEZ4SDJzeDFsY2YyRFVzOUllUl92ZUZ1YXRfSkhUbnlrZ09LT0d0WW96SHpVQXVOcS10Mm5CMkxVSmlPV1dKVlVZcTBYNl9uSUw1MjhUanJGV0NWVkV6OEFPdVViZw?oc=5",
-          "published_at": "2026-12-04T21:18:04+00:00"
+          "title": "Projected Lineup: December 5 vs. Toronto - NHL.com",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JZ1FTYkRCLXpHczljVzBBLWNaUFlEY3lsV1lFT00wMEFoVzZjZ0ZVekFfbFJkd1gwWEZUMUdKMEwxMFZLa2NmSEVjMTVlaGZFYUJURHFyakRlcmhrLS1xanYyT2R0VXZxWWo0N0NlVmFmTGdQTzVCaDhadW16N2s?oc=5",
+          "published_at": "2026-12-05T16:44:15+00:00"
         },
         {
           "title": "Wallstedt buries goalie goal - NHL.com",
@@ -129,14 +129,14 @@
           "published_at": "2026-12-04T06:01:29+00:00"
         },
         {
-          "title": "Kraken at Ducks projected lineups - NHL.com",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT3U4ZzhLb0swZ3lmaW5TTWFpdWlzaGxqSTk1QnR2eTVCb2ljUDN1aHAzR1RreGIxZUhZV1pmVGRBanpIZXFjWVRKQTFSQVpoRzZVb2x0bWxJajJWYkYzeW9HTFhDclJiSG42c2pObjBJNDUxeHpDRHZSUUhNSGpNdlVrb2QtQXZIbFE?oc=5",
-          "published_at": "2026-12-04T19:18:49+00:00"
+          "title": "Starting Lineup Read - NHL.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tQnF0NG5BSmNkY3JoMkRIQ0dZQmJUSWJldHlIdEF0VVBJem9yMUx0bHcxQ1dXYUxFalVjaXJhTTdJZ18yQkN5LVNZdTRJWDVSSEh3MTNWVHlKaHN3MVNKVzhpMm5aeVRDZ1k5emJPNlQ4bFBmNWc?oc=5",
+          "published_at": "2026-12-05T06:20:56+00:00"
         },
         {
-          "title": "Sabres at Canucks projected lineups - NHL.com",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLW1DZ0tWYUdMcUhpX3pqb2ZnWXhNQUpGWjZhdlluWHVsTm1Fa25SZXFISGZ3SmFFcDVWazlBUVgxMDgxQ3lyVWRXcFRtaVg2U21lUklkLS1oU1BxYWN0aW8zV3UyenFkY1VreTNSeklEZElsSE1ZZDQyT1I4RGZGa0J3NlZsS2lFR3V3X3VyVQ?oc=5",
-          "published_at": "2026-12-04T19:18:50+00:00"
+          "title": "PREVIEW: Carlsson Returns to Lineup as Ducks Take On Kraken | Anaheim Ducks - NHL.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb19wQXNpS2RHdzQ5WXFxX0ZfMDVfQW5GRnp3aW5fTGhWLUdqZ25lTF9HaUVfU0pSSkl2YW10ODNwczNzY1VvT05jdWZka0NJRmxfN1NOdUJEWVBZMWc0QVlJMWg1Mm5Sbjhkd2JieEhZY2lqV2JSMnZodGVHMzRQWks0dzdjYXpGWW5lVXkxODJHZU0?oc=5",
+          "published_at": "2026-12-04T21:10:08+00:00"
         }
       ],
       "note": "Headlines are leads, not confirmed team news or P2 FORCE triggers."
@@ -145,9 +145,19 @@
       "status": "HEADLINES_UNVERIFIED",
       "articles": [
         {
-          "title": "Week 13 Fantasy Football Injury Report: The Latest Updates On Josh Jacobs, Christian Watson, Malik Nabers, And More - Sports Illustrated",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOR1RFdml6VF9qeGdEcURBejRvQWpMZXppTjl2SkdadUhMa0dUZjlHRGtpZ3VLOEl0bThrbzhJcmk5djlja1pFN0lFc2pHTmdQMnpzRVBNQzZYYjhUNU1RR2dTd0FMOVlrWmVGYi1xMy0tSzFkWXNrZWQzMjRmZGlXc3o2X1hHSzQ2OFJ4TERneWlBUUN3VE5mQ2g3OF8xTUw1dnRqMGFyRjczYWFMeUM2SlAtdUZwdVZnSW1Cc2tPeldnNUhIVHozeDdkRktPNEQxQ0IxTy1vRTlXWWFFcnBSWjkxNklTSFk?oc=5",
-          "published_at": "2026-12-05T00:05:49+00:00"
+          "title": "Final Injury Updates As Georgia Football Gets Ready for Texas in SEC Championship Game - Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUDJaRkQ3VFBxUmdHS2lVVE81TmNKaElkUTFqVmw5LWlQQ09Udi1zQ1dVNlF0T2RobzItZTVUb2FKLUpGb1N5alVFTTdUV3hITnJkX084R1E2SEowZXJIbHdvekF0U2xRUmtOMjhObEc5M1Exb2cyM0lFWGRtdEhUVHdHLXhLNG1PZU5KOExpdWs5Y3hRd2xrVmhYei1iTk1ET2Jib3J6RnZaM1Rka2pmZmphMFNCdTBLN3VtYkZlSTZmQVVJc19NWVc5cGVlWHM?oc=5",
+          "published_at": "2026-12-05T15:42:37+00:00"
+        },
+        {
+          "title": "Colin Simmons injury: Texas football star expected to play vs. Georgia - Austin American-Statesman",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQXBZTU91Tk1ZQmJmTk9zOHpFUGhlcllfbnZDZnE3UTRLak5kT3hjeDNZYW1ZOWNyT3FUb3d4Z2VfWUlmM2ZTVXFaQ3c1NWI4NnB2UVRQbHl0ZzRkQkRfU2p3TVV4VzVtMzJ2Q1VQdFZ3Y2lWYUlNQ3ltZ2ZZX3J2eGdON0Y2QnJ0T05OOXhzS1BRaE1jeVdBdm1PYU5Gd2daalZobGtZZEp4UVk?oc=5",
+          "published_at": "2026-12-05T16:42:15+00:00"
+        },
+        {
+          "title": "Indiana Football injury report: Hoosiers without key depth up front for Big Ten title game - Hoosier State of Mind",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZmpNMTlhWGVieUFQOC1YTXI1MDhuUEVCellTNE4zM1lqbzh6MVhHRERUQlVLV2pXUzVaSVZmSkpQN3B4XzJpLUhFSEotLUFqWTIycDlxREhuVVl6NThJbzdxWkZiVDRVMWI2RkkzLWFQRTBoaEtWeW5qd2plRU1aVHdQdXJrUTJpTzRZUC03bklFZmJxdUtEcDF0czFhNUJ4Q2NXT2wybjFiek03elB1NW9CT1Fqc3J5ZU8tLUh1b3lFRTNQWWJGTVJOY243QQ?oc=5",
+          "published_at": "2026-12-05T15:15:00+00:00"
         },
         {
           "title": "Texas edge Zina Umeozulu upgraded on Friday injury report - Burnt Orange Nation",
@@ -155,14 +165,9 @@
           "published_at": "2026-12-05T01:34:00+00:00"
         },
         {
-          "title": "Georgia football injury report vs. Texas in 2026 SEC Championship Game - 247Sports",
-          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQYTBsRVJYVEFycGZLMnVJWUZUbUR0TFZlUi1VWHVJbUFYNTg3U01sXzhMdVJBTmp0ZTlBWGVNVTFmMlNfMDJONDlLMlQ4Q0NSX1hJVFF3NjNQRVhpb2Z0Z05TeEZqbVBpakZpS2tYYzlTVUl0dEN0WHhUZ2VrQ0hpWGhhb3JzalhMcUhONTNhT1l0dk8yNHFac01yZnlGM3BiQmlNT2xnRzB0YWJkNV8zTW10eHRrODFPWkdJMGplbUdGbjlaeWpVMzNuM2YyTVVhNVU3ZFFKZlZXMWlvRHhmcFR1d3hUdWl4THRWOTEyNUhzT0xDTHhxUHRnWWVVTXNVd0lPTjkwTGxaMkc5SVhCeFJERWxTSVlxUWllVno5bzk?oc=5",
-          "published_at": "2026-12-04T14:47:51+00:00"
-        },
-        {
-          "title": "NDSU’s Nathan Hayes Makes Announcement on Injury Before Mountain West Title Game - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc0xTNXA3M1phNFhqWHJCemVOcm5YYzRSV1NubVRLV3d6MF9MSVhZRm1kaUdjbU51SWFFYmdDY2N3QU1ySGhlTGYza0ZYRm40WDFPLXQtNlBpQThOMy12a3BnSi1pSjdRZlNkUldKM05rbjdjcklWMXQ3SUZTY1JPQzgxdnFVWGdBdjhOMDZGdi14ejZPOG5YbnB5Slp1OEpINXJoZw?oc=5",
-          "published_at": "2026-12-04T21:40:22+00:00"
+          "title": "Texas Gets Concerning Injury News Ahead of SEC Championship Game - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV0Q5QUxlSjNUUS1HUG5WUmtIUHN2THhkc295NXZuSlZvdDRaYkdYZS1yQTFtWmZzRW5vNVpYWXVMVUltY09iOTdPWEYzVXBIUmEyNHpWb21WQll2MjN0MzJZSFNlSXc1SGs3RUlZcUVRNkg3QVR3dkRZZHQ2cGd1ZzVEd19Ib01SeUxhanY1bW9KZTFicGZiXzlCSTVaWU9u?oc=5",
+          "published_at": "2026-12-05T06:18:20+00:00"
         },
         {
           "title": "Fantasy football Week 13 injury report: Backup plans and pivots to help you win - The New York Times",
@@ -170,19 +175,14 @@
           "published_at": "2026-12-04T07:49:46+00:00"
         },
         {
-          "title": "Kansas State AD Gene Taylor reveals details of Avery Johnson injury - The Topeka Capital-Journal",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTWZtUmMzbEhKUDQyT3pZSU53MVpIcnNiZ0ZWMWlBWU9BMWZfRzNkR2MtUzc2Z29SY2lLcGV6QmQ1Z0o3N2hqWVEzY19rU1NYSFA2X1M4dFdranhMdkdVUjNvYllXMVlQaWxqdl9vR2NVRFRlbndEOWpobTVTSFk5bWpJR3JxNzlaOWZRNHlDX2I4b3U5T1Znc0RIdXE5azNsRl8xdTliNWNORUVhVDQxVFFDNDVrLU4yRjg0YUlzeEk5Z20zQWdoWDg2cndGLU5yTlViOFZibXMzZmNsSU40?oc=5",
-          "published_at": "2026-12-05T00:31:00+00:00"
+          "title": "Georgia football injury report vs. Texas in 2026 SEC Championship Game - 247Sports",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQYTBsRVJYVEFycGZLMnVJWUZUbUR0TFZlUi1VWHVJbUFYNTg3U01sXzhMdVJBTmp0ZTlBWGVNVTFmMlNfMDJONDlLMlQ4Q0NSX1hJVFF3NjNQRVhpb2Z0Z05TeEZqbVBpakZpS2tYYzlTVUl0dEN0WHhUZ2VrQ0hpWGhhb3JzalhMcUhONTNhT1l0dk8yNHFac01yZnlGM3BiQmlNT2xnRzB0YWJkNV8zTW10eHRrODFPWkdJMGplbUdGbjlaeWpVMzNuM2YyTVVhNVU3ZFFKZlZXMWlvRHhmcFR1d3hUdWl4THRWOTEyNUhzT0xDTHhxUHRnWWVVTXNVd0lPTjkwTGxaMkc5SVhCeFJERWxTSVlxUWllVno5bzk?oc=5",
+          "published_at": "2026-12-04T12:45:00+00:00"
         },
         {
-          "title": "Suspended Hopewell high school football coach will return to the sidelines for state semifinal - WPXI",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM1plU0NzNWY2cTRmYUhZYVA4YUh1ZGN2Znl3Q2E4akxHU2pybjk2N0hlSkpNMHV5UEN1cENUUk0xWGhGTkZfQmR2LTNFVUNpMURCSFVkNU1GN1JpY3RXVTIxZ1ZTQWlZUEVOREpxRGRxV3BRekZMVU52MkRyc1U0OUd5NmlvRzZPU0xzaEp2aE5RdDFncEFkeW5zR2VPOXFfM0lLMWRsQS1DaUVKT2VKeEJ0eTg5T1pqblBXdXRXNzZfaXBFT1N1SnBFc1RqclpkTHBTMlBfb3I3eUHSAe8BQVVfeXFMTWdiSS1XLWpUeHhrSDRHQ1VVQVZhbzhrMDRHS3JZaF9sTm0yYmxfNmF2SE1LQlJuaDVQdlN0bnc0ZjVkNXp1TEhiN2pLTDZLc3JSQmhNTEZ0cktrRjlsbjVHUnFUTVRzN2diamZHeW1MYW05ZVotZ042d3gzemp5SldOb1hQM1puQnVlczBIQUNJSU45ak1iQzNFTnlZeWJvc093eTZxeGxCRHhBV2dMejRGS3JVLW1SRk9GTEUzU1JzVUFLQWI4NnFxenpWdktISEJjUWZGUHFFaV9zUlJ0OW41aW9hSFQtVzBpQzYtNDg?oc=5",
-          "published_at": "2026-12-05T01:16:00+00:00"
-        },
-        {
-          "title": "Suspended Hopewell football coach Matt Mottes reinstated ahead of PIAA semifinals - TribLIVE.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdDRrczJFeHZxTWNmOTlNczVPeVFnT1I4RURlQ1NyNlM1b2ozY0xVTDRYMTd1OU1aOGFZWmQ3SjFfUURQLVR4YjVXTEtFR1AtSUQ0SEZoZ3VlMzhDb3NHakY5TVJHWHg3czJmVDh0cVoySERVSEJNcjU0cE9CelFNb05faGEyb3N5Qmx1NG5icDhsUWx0SlZrc2N0VWpGQXVWSTU3ZjRvVGNZT3BpbEMw?oc=5",
-          "published_at": "2026-12-05T01:57:11+00:00"
+          "title": "Examining Week 13 Injury Reports and Fantasy Football Waiver Wire Options - Bleacher Report",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORXVPZnRUd0l5MFdKRWhnU0wxeGw0VFF1NmJmNVUwZEtpUGxtMjJPU2g2eXlQelRMcFB5bW5palJQLUNvWUpmc184UVAwM1UxdTFGMllYOFhzdjVWaDhHQTR2UjBsQTVwT0VqZkZsWjBYd2lJOXkxX3VWZ3N1cWFGbjh6RXpOeEFYa1JCR0ptajk3azl2TEJVQjVTNDh2bnBJOVp4SllLSk9wbllwdko3b3E2b0ZGRU5QTEE?oc=5",
+          "published_at": "2026-12-05T13:32:34+00:00"
         }
       ],
       "note": "Headlines are leads, not confirmed team news or P2 FORCE triggers."
@@ -190,6 +190,11 @@
     "tennis": {
       "status": "HEADLINES_UNVERIFIED",
       "articles": [
+        {
+          "title": "Cirstea postpones planned retirement: 'Tennis makes me happy' - WTA Tennis",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObVRZVUJEOHBoa281UVlfRXUwT0ZrcEFoeVo1cUV4ZUxVV0Q4bzJhTDA4UVg2eXlRSXhyVTdKRXVfY3B3eUk3UEk5cTlFTjB6bUh5dksycjRLMFZ6a1R5ZjE0MC1NdzhzeWViSExnVThid2FoM2VHdEhTSUVvWkpMbkJjbk5kZlFaMTZZZlNQa3ZRQmZMMGwtbDNKU2M?oc=5",
+          "published_at": "2026-12-04T18:55:27+00:00"
+        },
         {
           "title": "Sorana Cirstea postpones retirement, will play on WTA Tour in 2027 - 懂球帝",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBOYmxlRjc3dmt4VFh2cGlUZmw4Q2l5YTFreC1IYUhxTUZ3dWFZTWF6cXp0WTc5dTNaMWpNTmYtQ3JZOHExYjQ1R1dNM1FfODg?oc=5",
