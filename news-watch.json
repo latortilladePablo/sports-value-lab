@@ -1,50 +1,45 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-07T03:28:11.760257+00:00",
+  "checked_at_utc": "2026-12-07T15:15:27.032929+00:00",
   "method": "Google News RSS headline screening (unverified)",
   "sports": {
     "nba": {
       "status": "HEADLINES_UNVERIFIED",
       "articles": [
         {
+          "title": "2026-27 NBA News, Injury Updates Dec. 7: Dejounte Murray traded, coach Doug Christie fired - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTE1zdlVrekF5Y1JITUVjLS1MYTlVeWhrcXN1ZkdoYlk5RDFrNzFFbkhMRDVEMk9YbEM0TTgwcXBQUklYbHFWQm53VjI0RW52MGIwVTZFVTJzN2hvSDRDQ0JRRDJfMjVscm5fLVZXSy1wNlkwYmlqdXptN1gzVzlsallR?oc=5",
+          "published_at": "2026-12-07T14:00:00+00:00"
+        },
+        {
+          "title": "NBA injury report: Curry, Giannis listed on Monday, December 7 - TalkBasket.net",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZmtKOS1mUkljY2RqMXV3anBETDNVQ09nN2hYZzdGYlZ6WnhCdWhUR2R6amRlVTNOcEpUaGpTQjVmcl9vRkZFcFJLTGcxN2xFYmtCTEpfQmZLUXpRdE54VWxSUUtkYTVIT3BVV0NkdmVGMzBIR0ZrQ1B5RGFWQlBVajllWWdsd1VDOEU3aE9QYVdtZHpWSFhrcw?oc=5",
+          "published_at": "2026-12-07T13:51:11+00:00"
+        },
+        {
           "title": "Wemby and Advanced Statistics Agree: Spurs Have NBA's Best Lineup - Sports Illustrated",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYkZBSXVUYkdhUl9meURuVXVLbXctR2VhajFTTFZtdkpNd2xxNzNUenpvN2lpT3dyTEs0QXl6cllETE5Va0VCX0JyQnRGVHhkTFhCelctMmE5X3hoTE1Wcmp3V1VMVUJsczFiY1FOTkNYbnN0dUY3amlIUEFkQ3VuT3VZV0VIRC1OT0xvMTNZWVRjNnRvREdBQVFyRkNrZGs?oc=5",
           "published_at": "2026-12-06T22:14:35+00:00"
         },
         {
+          "title": "Norman Powell Listed as Doubtful for Monday - NBA News | Fantasy Basketball - RotoBaller",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX1l2OUViOGxwMHpGTkpERVFUS0lWSHBwcmczSnhfVV9sQVhDMGxzSUhtaXFwc29MZnpSazNEeTh6eWx1STNTY1hDbVd4QVNrNzZBT0lnek5LcW1IVzQzczdaWldBQWxhUXBXUURQd0xtR2VEZl8ydHNPMnZjbnBtVlMzdFR6eS1ONzVwUDVQTmFNUi1C?oc=5",
+          "published_at": "2026-12-07T12:39:12+00:00"
+        },
+        {
+          "title": "“He was the one who started pushing the narrative” – Gilbert Arenas calls out Charles Barkley over NBA viewership claims - Basketball Network",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaW9sZXVHaExBd244d0tyX3lyTl9vb3hmdHIzQVBib3dHQmVCWG9sbFRwV2xTQXpMS0RjQ3ZYLV9OWjlaaHMxNFR0blE1QkJiLXFPUXNBQ1FLOW1aS2tCQlZvT0xLbHpFY0JocjAwdDNOOHQ4NkI3TzRMQTR2VE9EbFpEN2RKSDhITFlMZEM0S29qS3M4eVIybHZEMW13V2JvLWNRUV9WRnpOTWhObnFiNkVRS2FoZw?oc=5",
+          "published_at": "2026-12-07T12:15:00+00:00"
+        },
+        {
           "title": "60 Minutes Transcript: Jontay Porter, banned from the NBA for sports gambling, speaks out - CBS News",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWWpyU09jaEpKZ0VOYURZM0F3VjV1SDdkSGlSbzBJTjljYTFKV0tkT2l0ZTF1VE9BYk5IbGlhbXhYcXpNd1J5ckdfTnVvWWROUzR4QXg1Y3dNdjBaZmZzeEEzWDc4ZHlSNURZdEV0NGJsYzRUQkRvdkpvWkJKUGkwTC16eHhKREJ2RExnYnVobDJtYUVZaEE0SFlsRkNTVkxYbmhPcGFFcmRwTTRuN0NrdlBPS0ZjQVk?oc=5",
-          "published_at": "2026-12-07T00:37:09+00:00"
+          "published_at": "2026-12-07T00:37:00+00:00"
         },
         {
           "title": "Fantasy basketball adds and NBA bets: Get Hyland and da Silva into lineups - ESPN",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQnVyOFA2U3hCRUdYUE9GV3BLNWdnTW9xa3pWR1dzOUFpXzBxTXFJSG52ekxzOFVJSWxMbkhfeWhKSkxYcFdGYXJvM3dDeGpEbG1rd1g0LWZTNmNmMkNVcnE4TkdNVDRZMVYzSU1kdzVJaHk4M0xGSVF6VlM3MG5TWHVGdUhNdVhBTlRGVXBYUHRUMWlHU0tlNEFGOEFzbG5MVGNhZUNpbk1PcDA?oc=5",
           "published_at": "2026-12-06T16:08:00+00:00"
-        },
-        {
-          "title": "Coby White Injury: Might not play Monday - RotoWire",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORmFDMERVLVdRTmh2aV9MT0JKMTBBaFJKaXlZa3N1eDM2RVBuNVJKREY5M01lQ1lZeHNGWTJXdTJHUkNSbHd1WVVXRHUyVTIzTUFrZ0lGSHdqTDdXUl92Ulpub0ZLOXlNVVdhR0VCZGl4Y0Y1YmxHd0s0UGZ6RW9WYjVsbXo3aVMzV1RGYUpNQ0R0U3FkZ1RJ?oc=5",
-          "published_at": "2026-12-06T22:22:54+00:00"
-        },
-        {
-          "title": "Trail Blazers Get Reality Check As Starting Lineup Struggles Against Grizzlies - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdkhyY3psdTBQRjlDVjJMU2FtblItTUg5eTlQb1JPMXdOTkFaUU9aOHp5aGFGcHRXMzNkZC1xNzhMRWZyWk56RktHMGJKQ3BKaXo0TDBza0ZZMnZvZm12elpZNTV4c01IbWJhOUwzTlZhVnBUcThLRHVBaFNnZC01MlF6Qlh5TEJSbmRHUDdRUi1JcVE?oc=5",
-          "published_at": "2026-12-07T01:31:00+00:00"
-        },
-        {
-          "title": "Johnny Furphy Injury: Ruled out for Monday - RotoWire",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR3dZMmdDYXVKaTNxMUIwZk93ZjhRZmF4UXZUUEYwSmI1QVlMamd3a29pUk9vVjBkUjBsRWpvTDJuMWpNVVVpWUdSVUdwOTVrZ2hmLWNMcEFSYnJWLVRfZFpsSlotQ2Y2SnRQOUQyRmU2dDUzLUdyQWVnaGFSc012TWxUdXpOX3J1QTNwX0MtcFQzZFA3Q3cwTGhB?oc=5",
-          "published_at": "2026-12-06T22:20:46+00:00"
-        },
-        {
-          "title": "Jaden McDaniels Injury: Won't play Sunday - RotoWire",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0FIUlQyd0hmX2xMNF9PM1c4NlNzVDB6WkFNdVkzZ0NiRGRvMncyTWpCblM5VGpZZ0NQU29qZ1RKVGJESF9zcXZBTWVrbmdBMnh1aDc2OEJnbFI4Wi1TQzUxVWJEcGRQX1Z2b2FKMjhFcWVUbjA5a3RqQVRQRTZJQzBZZVVzUHBQcTAtLTVDU1dCRDFuWGhr?oc=5",
-          "published_at": "2026-12-06T22:25:00+00:00"
-        },
-        {
-          "title": "Tyrese Haliburton News: Off injury report for Monday - RotoWire",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd1FETFV2TkRpaXhuTzA1UTI0d2tjSUd6Y2hxWmp0SmRyRDIxbXZMTnkxWWRzazhsVFBYMTNnNmJNOEtPb3BGdm1jVlc4Q1pBWVlIRjludXpMdmd1WlBtTEFSN0wyZFdQeDFHendUTjQ4TWRBc0taUjVpaF9XdUxsRG02Z0FCdTFrWmxyb1JBVHNXVU4zLTNNZ2dYdnFHYkZ2Y0tlN2RSZw?oc=5",
-          "published_at": "2026-12-06T22:12:52+00:00"
         }
       ],
       "note": "Headlines are leads, not confirmed team news or P2 FORCE triggers."
@@ -53,14 +48,19 @@
       "status": "HEADLINES_UNVERIFIED",
       "articles": [
         {
+          "title": "NFL weather updates for Week 13 as rain, wind, snow impact games - USA Today",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZUdUZ2Z2MEo5N1R6Nk8tQTk1eENUYndyTmpUNmNhLU9HdGFHRllWOGJaM2c5ZVp0cVRMWlU1blNXYUFTNkNTRnZwRFlNak11WmR1ZHhqT0xlbG9pMVZyaXEtLTRsOWRFTFY2Zk4wVnlPS0dwMG5helVzdmphTjNpekxiZmlVVkItcnpRR2RrelRTUXhCSHpFREtaaFIwWXFZM3lHUVE2eW5iSkUt?oc=5",
+          "published_at": "2026-12-06T21:49:00+00:00"
+        },
+        {
           "title": "NFL Week 13 injuries to monitor for Sunday's games - NFL.com",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE11dmNsLUxXdDdKN3ZYcjZPZnNvWGR1Vkp4Mjc4b3RRbHhvTlB2amw3blhYSVNtT1c1VTZudGRYa0pkYUtuRl9KR2dNS2VFRkZvd0ZRS1lXczNXMTkxd2pESGttOHZVdlJlY3o1OTdCVk5meHRzbEZpZy1UbFI?oc=5",
           "published_at": "2026-12-06T14:33:00+00:00"
         },
         {
-          "title": "NFL weather updates for Week 13 as rain, wind, snow impact games - USA Today",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZUdUZ2Z2MEo5N1R6Nk8tQTk1eENUYndyTmpUNmNhLU9HdGFHRllWOGJaM2c5ZVp0cVRMWlU1blNXYUFTNkNTRnZwRFlNak11WmR1ZHhqT0xlbG9pMVZyaXEtLTRsOWRFTFY2Zk4wVnlPS0dwMG5helVzdmphTjNpekxiZmlVVkItcnpRR2RrelRTUXhCSHpFREtaaFIwWXFZM3lHUVE2eW5iSkUt?oc=5",
-          "published_at": "2026-12-06T21:49:00+00:00"
+          "title": "NFL injury roundup: QBs Jayden Daniels, Michael Penix Jr. hurt again - Albany Herald",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVFVOME1MQ3JHN2prZnRkZFpFQlB4aUJtRzVlSnFyUFdKQlR5ZUt6MU44TzBQZDlLLVlvaDUxNF8zZ1YzclVrb0tRTDFPZ2oybkk2Nkt6d2hLS1Etc1M4c2RySHVleUVObE5HT3hWWVVROGRKRVFGQkRXVC1CTHpsTl9EV2JjTnRKX1VwSHhkSlFfTmdhZkRRSG1hQ2NOWTQ?oc=5",
+          "published_at": "2026-12-07T15:03:55+00:00"
         },
         {
           "title": "NFL Week 13 games that could be impacted by weather: Snow, rain, flooding expected - CBS Sports",
@@ -68,29 +68,24 @@
           "published_at": "2026-12-06T15:37:00+00:00"
         },
         {
-          "title": "NFL Week 13 weather: 5 game forecasts that could have an effect - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SNmZWYzlCNGJXZWw5dUNjOEM3WjVQYUYyODZJZTlaUVRsUEN0S29USG44d0NSa214Z1JKTk81OWlKekVEbzVpSzdOZWJRZjFPSldJUm5lUkpmb2Q1ak5PWktHc2dKUFlzQ3VPVFM1YkdVejZsekFrU1lDQlY0RDg?oc=5",
-          "published_at": "2026-12-06T14:40:52+00:00"
+          "title": "Former BYU quarterback Kedon Slovis wins his first NFL start as Cardinals rally past Eagles - The Salt Lake Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BTkhadVRhdjRnVUJRY0VpbGpaMjZZYzZaU1pfTVA5RUNSY0ZTeTFSZjdEVFVEQUltRkFNdmcydkUzZ3hKbTZ2SUc1dmktZXVCMFZkV19UNlAyTVp1Qkcza2lHWHhYUWZral9nMl9id0tMUW42NW5PclRR?oc=5",
+          "published_at": "2026-12-07T04:49:26+00:00"
         },
         {
-          "title": "NFL Weather Today: Forecast & Betting Impact for Every Game - Sharp Football Analysis",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TLUJ1eFZUd21RNHh4U213eV9uQm1MTGxvaGNMT2hJOUV5SlQtVnhpSURyUElINmNVSUpEd21SWmVsUjJvRk5BMlZtbVg2cFVwWFVsNW1EMEpGWVRhTmFLSmVNaEtJb1F5c1FSTHpOcXFvOVNM?oc=5",
-          "published_at": "2026-12-06T17:37:58+00:00"
+          "title": "NFL Wake-up Call: Week 13 offered crushing injuries and defiant responses - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ0RZSUJzWDc2TEdNRGRBaXkweEFMY2VhLTdJbktFTkpiZV9HTVRMNVV0U2phMmhWeFMyUkczYTF0QTYwSVBGOU1vYUs0dmlxOEJQem8wbklqRDFmUGZPYkpMRkxmSHZHRVJ5UlNWWnBWUFBtLUg4eE1YN3JrdnN4SVZld3Y3YTJyWGJJdGRqVmV4RnM?oc=5",
+          "published_at": "2026-12-07T13:33:28+00:00"
         },
         {
-          "title": "Videos Go Viral of Intense, Rainy Weather for Bears, Titans and NFL Week 13 Games - Bleacher Report",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN0d1WmZnX3JmZXBkbnE5dldBOWNPbzBGMTVRd1EzeUpXU09xR1RHamk2X1pDMG00T1ZQc3R3Z0hsa1dhREE5WWc3ckEwcE1EYnhqSmI1SUcwdUlKX1pRT19vUDUwbFp6aE1PWDlSbVItRnpRUkNZcDRVNVpBc05BXzZGeGJmWF9jcktJTzJTX0c4cVFlMXJFQWJ1NUxrU3VOZmd4OWIwcXpCWHViMThQS2l0bl9HZXVy?oc=5",
-          "published_at": "2026-12-06T16:22:25+00:00"
+          "title": "Jayden Daniels Injury Update Impacts Texans vs. Commanders Opening Odds for NFL Week 14 - Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUUM5dUpGWEl6NmRHZkI0TFJ6OVpmU3VVMEJZN0I0T1MxMWtxNERLS0M4TW1fR3pDekJDZ0gtdkgzUmxvcGJ5RXpHUmtWTF9VbXZaYlZTTmUzNjJ2ZkZWNlFlbFhGN0ozTDdZdTlOVnFZMVh0WkdRNlVEWHI4Y20wTzI2WG9HdXY3cXY3a1FBTTUwSGl3OWpOejZUWDA2Wjk2dERSRTV2NXRRdEdUdVNXMDQ2dw?oc=5",
+          "published_at": "2026-12-07T12:17:16+00:00"
         },
         {
-          "title": "NFL Week 13 Injury Tracker: Quarterback Injuries Keep Stacking Up - Sports Illustrated",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9wLU9WcEFkb090VXM4WjY3TWpxeDMyY2h3UXBXR1ZzSjhlemJ0YTJwRDBqMVMxZ18tQnhTV2RtV0Y1aFBoODZJZUZSRTdfbDViV3pYWmZhSzViOEJ4Zy1HdFlULTJia1NHOUxtVWZVZnYtcW1sV05ZOQ?oc=5",
-          "published_at": "2026-12-06T20:42:46+00:00"
-        },
-        {
-          "title": "Notable injuries, news from Sunday's Week 13 games: Lions' Penei Sewell believed to have MCL sprain - NFL.com",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92U0lGUTZ1SDR6ekd6RENRbGFGdDBjRFlSNTljS3JueEw1dVFTOTl4aE12WlBfWG5KZlNkWmtHV2hRbXdTeFlBc2EwdmUzQzJlckpVNVRpTlRTRnYyWWFET08zdXYxWXUyY2FFbm16VFJaajNLTlIySVQwYlE?oc=5",
-          "published_at": "2026-12-06T18:21:18+00:00"
+          "title": "Lions RB Jahmyr Gibbs avoids major ankle injury despite hearing 'a bunch of cracks' - NFL.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcXA2TlFkX09XblotQ0o5WXRzWVUxTEpVTzhoUXZFM3BqZ3psbEFmcVVXU2E0LThEaEpGZXZvN0hGaUh2bkRrZTU3VTd5UUVpem1ZY0xybGY3TFBQOElqSS1xNHJTazRRSTlHZ1JZM2lTUU5saDFPRjY5dUplT1JFOTB5RmtONDVHbDBYckl0U2oycU84cXJEdHVJckJFZzlpUmZtV3NMLVA3dw?oc=5",
+          "published_at": "2026-12-07T11:36:13+00:00"
         }
       ],
       "note": "Headlines are leads, not confirmed team news or P2 FORCE triggers."
@@ -124,13 +119,13 @@
           "published_at": "2026-12-06T18:59:42+00:00"
         },
         {
-          "title": "Jets at Ducks projected lineups - NHL.com",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaU80RjduT0tlanZ5eWQ4OFBlNlJJYTNoNFJybkloaEFSZmVyWVhiU3lPZ2JweFJtelRlazZ5Ni1rX1hWLUtYSU5iUHRua3RGTkhpU1dVTWpWZS13QlBvME9pMEZsZzVQMjd1c29ZSTkzaEU1djdUQndXTmI2UFlWRFBuLWJuTC1G?oc=5",
+          "title": "Senators at Canadiens projected lineups - NHL.com",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb1dmSkZhdHNFTTF4S1lpMENneFZRSGl1NjNXczZFcl94STl0eDZndkFIa0RuZGJmaXVOa0NraFI5dVlrNDdLVkNDajNzYnlqclJlRkh5SDVhVGNYR25TZjJLX3FBZHA5djgtMEdRUF84elVIelE5bVJ2ZkZyaEdhaFpiTFFGVFJ1aEdJRGNIcWRFUQ?oc=5",
           "published_at": "2026-12-06T17:27:16+00:00"
         },
         {
-          "title": "Senators at Canadiens projected lineups - NHL.com",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb1dmSkZhdHNFTTF4S1lpMENneFZRSGl1NjNXczZFcl94STl0eDZndkFIa0RuZGJmaXVOa0NraFI5dVlrNDdLVkNDajNzYnlqclJlRkh5SDVhVGNYR25TZjJLX3FBZHA5djgtMEdRUF84elVIelE5bVJ2ZkZyaEdhaFpiTFFGVFJ1aEdJRGNIcWRFUQ?oc=5",
+          "title": "Jets at Ducks projected lineups - NHL.com",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaU80RjduT0tlanZ5eWQ4OFBlNlJJYTNoNFJybkloaEFSZmVyWVhiU3lPZ2JweFJtelRlazZ5Ni1rX1hWLUtYSU5iUHRua3RGTkhpU1dVTWpWZS13QlBvME9pMEZsZzVQMjd1c29ZSTkzaEU1djdUQndXTmI2UFlWRFBuLWJuTC1G?oc=5",
           "published_at": "2026-12-06T17:27:16+00:00"
         },
         {
@@ -145,9 +140,14 @@
       "status": "HEADLINES_UNVERIFIED",
       "articles": [
         {
-          "title": "Week 13 Fantasy football injury update: Tee Higgins ruled out, Malik Nabers to start - CBS Sports",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcm14NzBFakdNZEExdkNoRXZDdDJCdXk1REVXaDVFbkJETWlrU3pIeDFXRXJNZE95aFl5M3RFSnVOM0VYVkZHREFnOVMwQ3JOSEVHSG1lanhZUXhjeWhQSXZENXUwUllNTFZzVHQ3dC1wejdwSTRtNXpsNWR4bWRkZU5pTW1EaDcxWC1XY3IzUnZ3UkVJUnp5UXFJMl84b0J0eFVlaV9R?oc=5",
-          "published_at": "2026-12-06T16:52:00+00:00"
+          "title": "College football player dies days after suffering traumatic injury during game: School - ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQamM3THdDdkJvTU5LaldWcnpxX095bzZhWlU4Y2lYQ2ZwMnhoMU9vaVU5OFY2bnB4MVZFd3loQkd6WmxYVUZyYURSbVRXRm93eGZYNlM1bnhkNkJuUHlxRUFxdENaRm5kV0NFckhLRFpyWHZMbm9zaEV6MUwzc0Nfa2RFVC1YT0tfRkZmSWFPeEZNNFE5NzB2RlQtUVTSAaIBQVVfeXFMT1dmYnJ2akxIaTR0S2J5WHNfMDd0MVpoeVFJdS1KWEUwTjRBMEpNcWxhVVlSUEw5cXduNk9oS2JVNmxROUc5R0VzOEgwdjBnV0h5WG41N0hRNHkwY0xkVC1CZmVNZktndWNfVk5vcFJ0dllqNW9uS3FacGRBbGVrV0w2ako5LUloV2YxSEE3aDNDazloYlV0REdmeWxob1Bycl9R?oc=5",
+          "published_at": "2026-12-07T11:04:51+00:00"
+        },
+        {
+          "title": "2026 Week 14 NFL Fantasy Football Injury Report - Fantasy Points",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPam5hVG9pQ1czWEh6akc3QTgyMlg5SWxjajl3eVZleldtMmxCUDFWYTR3dTB3ajk1V0loX1NRUnpKTU5mU3Rzbkt1YWRsSWppQmtkaGhPbEl2dE5UNFdjeC1tQWlqOFJMaGE3QjNpWUVrRGhKM3ZFUGxQRldyUVlHZTljdmNBZEkxREVDeGxkcWtaRlJR?oc=5",
+          "published_at": "2026-12-07T12:39:00+00:00"
         },
         {
           "title": "Injury updates as the Miami Hurricanes shift focus to College Football Playoff - Miami Herald",
@@ -160,42 +160,31 @@
           "published_at": "2026-12-06T22:15:32+00:00"
         },
         {
-          "title": "Fantasy Football Injury Impact: Drake London, Michael Penix Jr Injuries Alter Falcons Fantasy Landscape - Sports Illustrated",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNEhZSGIwTUpFZGtBMzY4Mk1LT1NJRXdudDJCSEtjd2JqQmtFR1A1WXBvOUFXSTdGWEluN0xld3pBWU1oSkFnanVEWjhobGFRTFlvZ1k4NnVtSTV3TTNPQWhvSV9Da1cxODFMR09oT0J0cnZwRk5qZHB6SFNWQkU4NWpTUGdudlBDY0ZURlBtTUtKWkpiUHEyS1Fnc0NpUHd1a0VqaEtBdG9JcXE4cFF6STBXeVA3LW9TaEs4SVZabUxtWHYzWm91UnN4Q1M4dVpQbllvaUlCN1ZsQQ?oc=5",
-          "published_at": "2026-12-06T19:39:40+00:00"
+          "title": "Fantasy Football Injury Report Heading into Week 14 - FTN (For the Numbers)",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVVBDYTMyVm1JWjdDNnllQkNXTXFQM3BuRGgwTlRtS2NSSGJLdTM2YnlDR0g0Z2lHVWRpNlV3MHZxczd5Y25JYTRtWW5KUlBFbHlZaUZhUzB4a1lfZkEyNm1iN2FyM0NvaTNsTU5lTXJfTllvV1haN0lReXVrMHVMcXhfZFc?oc=5",
+          "published_at": "2026-12-07T13:39:36+00:00"
         },
         {
-          "title": "Start? Sit? Craft your best Week 13 fantasy football lineup with our tool - The Athletic - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeXN4YTNuZmoyazdZVnhIR0had2VJbXhWQlMzVWs4Qi16Tkt5eTRhVjJfY0ROcUlFQ2hGLURvdVVPWE9UTFJHQlFDQkZFZ3hCM0NuLXY1RkhCRzFPd21QTkhWVjI2MGw4WURvbnBDYlNOR1NKX2I0NW9LV0JqbWw3MDU5WWlWLTBlOE9Od1o4aDZPcTlmWW5MUU5FNkJKS1VkRnpieFJaQzlkbXRGOThSOWpnOE4?oc=5",
-          "published_at": "2026-12-06T20:01:23+00:00"
+          "title": "Jayden Daniels’ latest injury could have lasting reverberations for Commanders - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWFhnb3ZfRFBmZzlrUW51YkdCN3VvQnR6MVp4RFZkZjF6QnJqcUxsT19NU2ZSLVcwVDZTTEU3d3V5OTBvYi10cGNqRUpXLWxwbUpOajN5a1kzTlVCV2tndHdoZU8weE5EU1h2RlpFd1NnYUpYZFlreGQxbXRFSWs0NGhCSENtdHdHSzBFT3BzNDBnN2hNTFdlVlY1ZDJ6Tkxm?oc=5",
+          "published_at": "2026-12-07T11:00:45+00:00"
+        },
+        {
+          "title": "Bills vs. Packers injury update: Buffalo lineman in walking boot, Green Bay loses guard - Democrat and Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNQURzSHZjaFFBOFdCUzNCemwxTHZpdzJFOER3Ny03WjJhbzJ0VHhvY3BtWl84M1BPWW9SZC1tUFhZU2NXR0lWXzRoaTZrYTlCSjJzdFpUajFJSjZ0UXZYZjNYX2k1SzFITjQ5amZlZFZEMkJLN3U3R3RfdDViYlRCLTlGRWZldWZwYmhXd1pjNi1sb0IyLWYzSlFKZTNuT3I2UGFVazFoTlhkN2otNXVTNllmVHlETzFsbWExeVhSUXdSX3g1c1lOZmxzNC11YVVKLVpDSjEtWFQtcVZQLThUNnVwN2lQUHRVZThDTUxhN19hZUVadjR4dlNWUkdvTkFyTzUtUDlZUHhJTVk?oc=5",
+          "published_at": "2026-12-07T12:40:00+00:00"
         },
         {
           "title": "Last-Minute Week 13 Fantasy Football Lineup Advice - FantasyLife",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMThHV0Rxd1ZobUhLek05TUFpZXJXMWx6bFd4SV9kV01oYlEwUzkzenN5Q0tqdDFITDlpOVhFQWlNb2JlNFVCVUtaRjNZaGZrNnUxVk9iQWlMZXQyVzFCbUo5UWJTVUNxakxKSzBNd1lWb2h2bkpEeFJnN0JibFdNTFh6a0JBU0Q5Z1lmYXV0SUhLRXB4ei1hLWg0QQ?oc=5",
           "published_at": "2026-12-06T09:00:00+00:00"
-        },
-        {
-          "title": "Is Carnell Tate Playing Today? Fantasy Football Injury Update & Week 13 Outlook (2026) - FantasyPros",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVlJrazJDN1ZrNTc2NGZ2RnE1TFBtcnBQVzBZb3BvVzE4cUNTVkYwRmd0SHduMDBVS2VPQkV5R0xYeENDaXhndlRCNWVQZElmbU8yLW9MRFZ6OWNqSGpPV1c1dDVjUkg0YWgxOEdEQU53YVpMcVZuU3hVTXhVSHlpTWk5aG5mczhoek1CRmpYVzJOaTBYLXR2VmRnY2laalA0bThmWmtqNVczUnlvMlZIaXE2RGJ4d0hQUnfSAb8BQVVfeXFMTVBWQmtLNGZNQUNJY0F6MFBIQl9iUzJaczJscEJRTkNzbklnemFhd2d4cy02TG0yeEZHX0FXOFM5dWtpemZTMzRmR3RQQV9pT21FQ3h2dEtXTHZ2dHNUZmlMb0RiZ19HcncwX0l4UWtlVk5nWEtQd3JCSkNLREREQXlUMERtQ2VrUHg2LU5SWFREYUh1ZXo3YVBZc3ozODJFSWRNWEFjcFBPV0VBLTk1VUtHMGZTaFhZQ3gwWDdVSUU?oc=5",
-          "published_at": "2026-12-06T13:05:47+00:00"
-        },
-        {
-          "title": "Fantasy Football Start 'Em, Sit 'Em: Week 13 lineup advice from Justin Boone - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcmhtNU9zdzBTVVY4bVlyNEM4ZFJqMk1Wa2FfNVVEUmkwRHhUY0l2eEZQYlMxYWRFMnlaRWg2VV9SaUw1Z3ctWGRnb1RvZm9zR0liY1gwNnZldlJabzRLMTkzRnFPR09URmFLNkhhWjBmdkpORlJJM0pGa0h5bk9zWWl5bTR2dUtwVkdDVlRjODJXbFBwVlJVeXRZYl9BTFVzai1mcHgzZTBkTUhTbnhsY0pyYVRwMDBlenljbnFQd1B5aFVveUhN?oc=5",
-          "published_at": "2026-12-06T14:52:11+00:00"
         }
       ],
       "note": "Headlines are leads, not confirmed team news or P2 FORCE triggers."
     },
     "tennis": {
-      "status": "HEADLINES_UNVERIFIED",
-      "articles": [
-        {
-          "title": "Sorana Cîrstea reverses retirement, will play on WTA Tour in 2027 - 懂球帝",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42WlduT0FzMkl3STNHandDUVRfYXBLU2dGWU1QY2Zld1JrWXpCODhrU19wZzJrV0d0WDlfUnIxUkYyRXFJeEw4WDdRWEY4bnM?oc=5",
-          "published_at": "2026-12-05T19:25:00+00:00"
-        }
-      ],
+      "status": "NO_SIGNALS_IN_FEED",
+      "articles": [],
       "note": "Headlines are leads, not confirmed team news or P2 FORCE triggers."
     }
   }
