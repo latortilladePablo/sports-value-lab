@@ -1,20 +1,30 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-18T18:05:35.773143+00:00",
+  "checked_at_utc": "2026-12-18T21:56:54.708620+00:00",
   "method": "Google News RSS headline screening (unverified)",
   "sports": {
     "nba": {
       "status": "HEADLINES_UNVERIFIED",
       "articles": [
         {
+          "title": "Tyrese Haliburton Suffers Injury Setback, Latest NBA Rumors on Timeline to Return to Pacers - Bleacher Report",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFTMnd3WnpwNjF2XzFlRmFfVGNVMVZGWnJ2Y2hVXzN3Sk5QazlmTHd0RVg3b3c2R3BiOW91RzlTNWY1bVE2VERBLWhsNUdxZWs5VkZVcFhVTVk2Y0pqRUFTeV9aRVlyUzhubDZWajJHMkxZakc3bk1kcmtuUDhaQ3RzQUZaYkRval94aGFnVVRucW15Y28wX1hGcXpqbGgwbmhhaVZwLUlzc3ljTGI2eE1xV3VQa1NZUHk1RGxqckQ3bDNy?oc=5",
+          "published_at": "2026-12-18T21:11:31+00:00"
+        },
+        {
           "title": "Lauryn Hill and Wyclef Jean join NBA All-Star Weekend music lineup - Phoenix New Times",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUDQwc3N5YkVnMVVVdk9RT2xOZ0lvMTVDTmdXRDc2WDYwa0NtVWVFUE45cWRXaUtUbkZta3ZDTXNNZ2xQcGNZQXE0aV94a0pNbXpXMGo2THZkMGlIQXU0Q09xTEdpR1hibmlUMjJzNUJDYTRvY2kxVTZGUjMzSEJ0RnVERHkxZG8wVkwyQkVKcWVXVnZHLUZsSFpGYkhYSlhqWURHLWVkZ3VTZFRsNExn?oc=5",
           "published_at": "2026-12-18T15:40:42+00:00"
         },
         {
-          "title": "Is Noa Essengue playing tonight? Bulls vs Spurs injury report - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdFEwZV9tLUtRdDZaWXNvdGpyTHJJTkZPR2ZmeW54OGhwTHVvQ2dyWjdfWmZrN0Y2YVVJRGU1eV8zXzJ3dzV2QXFQSF9VUDJHUHVpTUNzWFgzSkVkZ2huZWRDeHhlNEZ1bVVKaDBqRWhFX2tORENFUFRwZWtwWWo1NUNsMld5NW52X25vNHIzcXM?oc=5",
-          "published_at": "2026-12-18T17:03:52+00:00"
+          "title": "Thunder vs. Hornets injury report: Alex Caruso, Coby White join stars on bench - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWGFZVTZ5ZEtKWHI1dERwM2RPQUVaN1Z6TVJWZkRtMVZhUEJGZUw4cjdFeDRGYl9vMl90WUZ1TjYxOEtHbFUzVEFrblp5ZndUMTdpbklDR2lhSUlaa08tZGd5LVRIYXNqOUYyNVQwaW9UdW1ZTjlkVW5CUFhuUGNWaEt1OEJlWTBOTUxxb01R?oc=5",
+          "published_at": "2026-12-18T18:34:01+00:00"
+        },
+        {
+          "title": "NBA injury report: Curry, Doncic listed on Friday, December 18 - TalkBasket.net",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdDB2V0xXbzAtRUNwMkxSa2c0X3oxdHBEdWRTNnlYWmV6a1J3SVRZcEVhZTdwcFRzTEpHWjc4UmFNLVppSFh5Tk9tYmg4elRmUUd6b3JINU1FczFPam16NEVaT19PR3BIWlQyUVgtMVlhNE11Nk9nb205OEEzS21ZU05LZFF5ajhlZjZSV3FFbDBnM2p0dEx6LQ?oc=5",
+          "published_at": "2026-12-18T13:23:28+00:00"
         },
         {
           "title": "Mark Daigneault provides NBA injury update on Alex Caruso - OKC Thunder Wire",
@@ -22,29 +32,19 @@
           "published_at": "2026-12-17T18:00:00+00:00"
         },
         {
-          "title": "Alex Sarr Injury: Late addition to injury report - RotoWire",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWVQxU3JJWHFRT1BfeUNmbDBxY2FxVEJ2UUR2cGVycF9yYzFCaTdxOFdLOTlnTkpmTzB4UGk4R09mOXdidTcxS0ZvWUs3ZU53TmxhQjRUcUtHM1VsbDBwVS1mdXlUQ0hkdHpvaVZvR29LMGYycnd5QkJzbHJSWHdrU0dvNHJKVDk2ZWgxSzV6OFhpRFZCTEpxNlhFVG44Yk1Bd3c?oc=5",
-          "published_at": "2026-12-18T17:55:24+00:00"
+          "title": "Andrew Wiggins (personal) out Friday vs. LAC - NBC Sports",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcFZ5b1ppRGI1RXBJclJtMkFiX2FuUnhuZC03VHd4eTZOMjFfdFg3TVd2eV9TZlRuTWZEeXF6SjB1ZTliWmtTOEhvNmZTQ3JiWU1aTE1HeUN2MHNOanpPSWRMU1BCUTYyR01aeThpMmFFaFhrYlFxN2lFX1pPLWtFYndqamZNdGViQkZLQW5vcFFjM2hMVXFUS2c2eHpjUzl0NVFhLTJEWGtMdlFPYVE?oc=5",
+          "published_at": "2026-12-18T20:15:05+00:00"
         },
         {
-          "title": "NBA Rumor: Warriors To Add 10-Time All-Star To Starting Lineup⁠ - NewsBreak: Local News & Alerts",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSm4zVURvSzljVDEzbVJVWmhNZGlMampVcUZJcVRzQjlhTDY5V0RPRV9NcGI5S2RKTTR3WkFzZGJ5MTFNX2F4S0pKSVJRZ2FxYXlxQXFybmdzajNGV2xwcHJoVnl4NEtWYnJpSi1HTWNiUUJSa0tROWxBZEM3emxwVy10UmlsekhtMDIyczBGRGRLTks1MVkwcHQ3ZWQ4eVBWdU55YXdmQ25pUkNjT2JBdG9OVGRVNFFNUXU1azREUldLaUY5WGY2U3lyYjBkVXFP?oc=5",
-          "published_at": "2026-12-18T13:10:11+00:00"
+          "title": "Caris LeVert Injury: Questionable Friday - RotoWire",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSWFfR1Q5ZWdTMHpVaXB5YS1PUV91eWQ0WExOa2xsanhiWHBRZk9iRUZ3SGJuSnU3R1pLck4yVndFOUhkWFFlTVlXanhlejJzSFJOUTVya3BKcmxfbzd1VVUtdFVFLXZVS3FUNzF1TUU0UTR0QVFaMldzVGpIWTY4SXhmU3g5ZHFhZ0tMM1RZeGlMZ055WTJv?oc=5",
+          "published_at": "2026-12-18T19:00:44+00:00"
         },
         {
-          "title": "Clippers rumors: NBA insiders love how LA is ‘digging out of draft pick hell’ after Kawhi Leonard punishment - ClutchPoints",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQmx3M2tXVHB6SnQ2NXMzVWphVXAydS1CZUNZUk1fMDFLdkV0bWlzc0swMS1UbEhlcjdodmt5UFBZelJ3SjFEcThtcnhSaHlmZTZDSjdXVHVwSU5rNENZNXNua1hXQWVNX19lb1E2YnpuZ01RSVp3akpBX201NGZXSmNiVVVtYVBXSHBDVEpqV2lram5QZkpoclB3elYyMFRDNmcwaVZ6UkRoOTdvcmNDV00wdHpsWW9YRUlISFUyaGYyNnpHLVA2OFJldFl4dw?oc=5",
-          "published_at": "2026-12-18T16:26:54+00:00"
-        },
-        {
-          "title": "Raptors star Kawhi Leonard out 2 months after knee surgery - NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNVMwaUlwbXRjY2JpdDlVcmktUjYydkJUZXBHMWVhXzRzdmtwdUVObXFSa2Q1RlprYXFaSUE5RVB3ZVF6TlNSNG9nbkcyUWN4ZVN5NHlZS1ctU3dwRjN6eXBESjZuV0U5R3hDUnJ5aTUwVUhJNWlnVmh0TTFVOTQzd1JDQktkbkJFa09mcV9UQWdHcEkzMERINW55MFp5NkFPeUtWWHJpYw?oc=5",
-          "published_at": "2026-12-17T20:10:25+00:00"
-        },
-        {
-          "title": "Thunder vs. Hornets Injury Report: 7 Players Ruled Out - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVHhiOWVYSVdjVTNuY2ZVTUNXMXNBV21GM2JfSGtTaHhqaEg2MW9fSTMteFFSYnB5RzJOTVZfNXJvVTNiRHVnbEo2czlLMEI3Sk5SOUhxcTVjZDhKWXQtMnRkWVBTY1VMX0xtQlRPZDN2SVE0YUkxeWFUcTl2TkkyRjJnalhuWVVTazN3SmlR?oc=5",
-          "published_at": "2026-12-18T13:08:47+00:00"
+          "title": "Today's NBA DFS Picks: DraftKings, FanDuel DFS Lineups, Values, Stacks (Friday, 12/18/26) - RotoBaller",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMUpJUjZJa1NPanNFZXFxRlB6RC1KRFZMTkhHT0w5TFQ2X0pId0xvV1AtdjUxd3RyZUNoZ2ZRRl9TRmw1ZUZSWTZJRWg5dmNIQlFVb3ZzcDhwRzd0NTg4YmZMQWxTNnQtYm0tX2dfUDh4UHdfdHF0ZWw2dlpnVWRUOHdnQkE1LUgtb0RSeUNQcEdsRkQ1ZVlXWGhYc290dVRKbVE2aDV0eE9TWjlCdEE?oc=5",
+          "published_at": "2026-12-18T13:58:16+00:00"
         }
       ],
       "note": "Headlines are leads, not confirmed team news or P2 FORCE triggers."
@@ -53,44 +53,44 @@
       "status": "HEADLINES_UNVERIFIED",
       "articles": [
         {
-          "title": "NFL Inactive Report - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4yOHV6eWluTWFPczYzV3FES2J6Z1RSX2NlYmpPWDU4dE14Y1hjSEZ4c2F5YVdab2d4Y1RWZlRqUk1OZDVYR3B5aUpmdDdFRW5ENzRFc09TSWthVTFObDZBblBUSTlqQUE4eDhocDBQY1p4VDhIdmtLU0dnWTk?oc=5",
-          "published_at": "2026-12-17T23:50:56+00:00"
+          "title": "NFL injury tracker Week 15: Latest news, fantasy implications as Trevor Lawrence (concussion), Bucky Irving (ankle/personal) ruled out; Jahmyr Gibbs (ankle), Parker Washington (shoulder) set for returns - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPdzBfR2FtblBvdjBvVl9aenV0bkI4akZsb0dubGRvVlpDcGNuU0x0TGVvZWg5WEM0M040alpQRnhIejAxVUVfS3ZjV0ZzMzRGRFlib3VzS28wbGpXRW1WNTdWNUxsNlcwT2FtTmhHdTlFZ1k4ZnFpZmhGVFV4S2hfdkRWZy1jNV9CS3k5WFQ0Ti05dkRnVVdNQ08xSXNETXFLYV8wOER4TjZybnBJaTYtYXA5a3o2cjVveFRETzd6Z3laWlEtOXZmV3ExakdDUmJNV0pOQThlS0lvNzdWa2hZSHVHRW1KcW1GY01kNGtEcjM2NXd2OTlyT3p1YUNvS0lJZW9RRkZBU1Z1ck03X1pBRGxqRE5CMkY1MG42elRsMkZyTE1DQlB1TUx3YmRDcmtvUlk2TjZkOGpKXzBTYkZHYjY2WmIxeWQzNVM4clhuamNYNUdwc0JIbXBKSkRGTGRQaGc?oc=5",
+          "published_at": "2026-12-18T20:27:56+00:00"
         },
         {
-          "title": "NFL Weather Today: Forecast & Betting Impact for Every Game - Sharp Football Analysis",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TLUJ1eFZUd21RNHh4U213eV9uQm1MTGxvaGNMT2hJOUV5SlQtVnhpSURyUElINmNVSUpEd21SWmVsUjJvRk5BMlZtbVg2cFVwWFVsNW1EMEpGWVRhTmFLSmVNaEtJb1F5c1FSTHpOcXFvOVNM?oc=5",
-          "published_at": "2026-12-18T12:50:55+00:00"
+          "title": "Former NFL quarterback hired to coach hometown high school football team - KPTV",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMFVwUlRiV0VUa0k2b2RnMzRJUFhiMDVKN24zQTQzeTNyTEdhSFl1U1pCX1hBcGIyd3E4THFUZkJfejBXeW5ydDRNNDYyWUdyQnVrZjBHQ0s4TUZEUTF2WXZQMi1jNHg4UDFhQWxXTVk3aWgwQ0VyMFRmUVhpcG01cUQ3ZE51cjRmcnlJZUxudGdPbFFyQVBVcFNQYXpxa3EybS04NtIBuAFBVV95cUxPYjljTzgyckVvMk01UFNJb3RTeG1EeVVUdmtRVTFfbWUxX0FTZGNiX2xCZXpzbm04VEw2OUd2U3NaNm9VaURlVnlxa0ZqX0trUzdfV2UyNExHWUJmRmRQUlpYWVo4VEZLSU9Wa0JHUTJJbkJ4TnV5T2ZoakhCcUduZVhIcDctN0xGcTJXdl9BeGEtcWZUY0J3MEViaEg0TFpTbjJHWWhQQ1R6QjlYX3VBU2c1T2VDQjZP?oc=5",
+          "published_at": "2026-12-18T19:01:00+00:00"
         },
         {
-          "title": "Fantasy football rankings for Week 15: Quarterback - ESPN",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMlFRM0VMb012UVBvMms1cWdnbnBtYkZiZ2hMeS0wdU1wY1A2aTdzOE1namxwS2x2YmU2V2I0aTdPdFdLWGZwWDlrdkdlcDlrVVFXQ3JQSUtlSE5RZEYyRjgzOW5zUGhTOWY5ZjJrN09KZnktVTVkUTNhNU1ENU1oNkVzUXJ3alNGaDNDeTRyTERRZ0lzcUFKdXlkcjhmS1VsVDNFdFRhZktBMEhtaXBsWHFyekp2ZlV4TnVGYjN5Slo0UkRLVlpvcW93?oc=5",
-          "published_at": "2026-12-18T15:42:00+00:00"
+          "title": "Former NFL quarterback hired to coach high school football team in Frankfort - KGNS",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMENzWTMxU1J6enZwVDU3cDNrekxxYS05UnpiY1huRTNiS3Z5VlFuVVhXQ2x2eE1KM0diYmhkbnpyWlFqbTg3eTdsZS1wN3BLLUdTTVo2SWJFWTk0LVdlWFNoMW9GelpRZ242ZGI5a2NVblRfWnFWa0FlOU96V3Q2OVY4MVNjbjVpUk9EWnpoNzl5T1JhRGlkZ1d5WHhEeTRkVng1RXVoWVZ4bXRh?oc=5",
+          "published_at": "2026-12-18T21:18:42+00:00"
         },
         {
-          "title": "Chiefs injury report: Update on former Vols vs. Patriots - Vols Wire",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdUxJUU9Qc3hZUElHQW5TVzFWRVktcFhhZWJaY3dYdGhvSHNjWHlrUmMzWXZiTi1UWEY5MlRiU2xfMTBxTnh6eF84NHV6M1AwOGJUU0czMF9ZamdveTRiZDJkTUpEenVkQlVCR0Fhc05nTEJCcEtlZUxyZEdEUXpUY29tc3NUSFJtZVA0Z3dROHlIMk1Wc3FXckJqbTlrQ3RMS0pZaDBpSHcwVUNMZVVBX3VNTEFOeHNESFozSmNGNDM2R2hEc1Z4T3VMZmpaM0VnYmVqa0xDLUJfcTRmZUsxZm1McVY?oc=5",
-          "published_at": "2026-12-18T09:15:00+00:00"
+          "title": "Final Vikings Against Lions Injury Report for Week 15 of 2026 - Vikings.com",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PTi1rZUMtNWRQNC1Sai1zXzJOTWMybFBWVzU4c0psX2tIRi1NWXZaWWNNU3dubzBITnR6U1dHNW54Z1d0dlZJNW5VbFdhZThVQjRGbkhSMVlyWFd6VEdFZUVvMlozNkRWS0szelJBU3Zocm9hakZaVXNRcE0?oc=5",
+          "published_at": "2026-12-18T19:52:30+00:00"
         },
         {
-          "title": "Which NFL games could be affected by the weather this weekend? Week 15 forecast for Dec. 19 and 20 - Diario AS",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRllpQXNkX0RILUdhdFloUlVicDJWME82eDFRMGtqYmxuN0lIUGFCQXRmWTNuampxSERudFdRQm4tbjNXLXdLV3VfeDZ3Y3VndXZlN05TYmgtNkE1ZllTSXZMQW1Tb0dieXRiaWs3QXc4VzJLcFg2bmZSX3JwdS1YUzNfU1ZMRE5uaU5TQXNEODFjam5mZnZtSlQ3Q3hfaGFRU0cwWUtnYU9aMXFfRWRFQkRTcHozNjRKcmRHSnY4T1JEcUI4Q0dKNdIB3AFBVV95cUxOcWg4STQ5SE5WajJHZElzZEg5ZzZuRkJFclRHZkxSbEsxaE84S29qUkpZMGhQRGJkX1NHLWp2bklIcTd3X0RVU3FpNUNlY2NYWVJ4ek45MjJmRkZOTVJKNlZvdVVNZzlBaWI2YlNhZXlicHdoUW5kLTRKdWdRTHQ1cWJ4NDBPUVpsV0N5eDdXTTFJZndOM2VOOEMtXy1iQmY2Z2l5emYySC1TazFFNy1qM1dhVEdkOVRTV0RtaGR2dEtlYXZoTHZiWDRCTUJDU2ZfaElYSl95ekczZnFu?oc=5",
-          "published_at": "2026-12-18T13:16:53+00:00"
+          "title": "Former NFL quarterback hired to coach high school football team in Frankfort - Valley News Live",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeFVNc1lJc0tYN2FjbC1Ca3ZYV2lQazNmRkhiZjdUUDNJSjRCUHRQRHFlWTBNdHpXVFlMWWZ2bVVodzlydF94UmV1T1hLaEtDSk5TUmF1OThrbWVpX0c3Szd4M1NuOUxKOGZRSWdvNkp4VzZGUjI1TUZaaFFnTW9paWpaTTREX19nM0hFeHdUOHNHMzYxd2Y1UHlBSmFvT1VTdUdaT1RfeFlXRnh6LVJpNUdEMkU4VDBHV2JV?oc=5",
+          "published_at": "2026-12-18T19:56:21+00:00"
         },
         {
-          "title": "NFL Injury Report: Trevor Lawrence, Joe Burrow and Jahmyr Gibbs Among Top Week 15 Concerns - International Business Times",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOOTd5ZlRqeDY5T2toSEdWNTltLUxrX2wzRjItVVV6WS00WHRraERNbVJGMXdJeU5vcWp2NHRJcHJLcnVfdTRCXzZiVUhVY2o4UDFPUEdlNXJmUnZzalVTQUF5MA?oc=5",
-          "published_at": "2026-12-18T13:17:55+00:00"
+          "title": "Jahmyr Gibbs, Trevor Lawrence, NFL Injury Statuses and Fantasy Impact for Week 15 - Bleacher Report",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaVdLaU45Y3U5N2M2bmtHUVM3RFdJSGE1SXJyMUcxVmxFb2hTMjM1TVNBOFRubHVIX1pRM3hlU2NrYzNyV21zZnIxdGV2emJmVURVTTlkdzE5b1l1QWw2R3FtY3FEYTdIMGNIaWdFb3k3OUF1eTA4TGVqZEh4WTdaQjk4WFliMml6d1ExVUlFZUY2YkhBdVEzOEk5Z0dRWlZfM2NiS1dGMGUwWDhwSnlLN25GUjc1eEV5YkZwZw?oc=5",
+          "published_at": "2026-12-18T21:55:55+00:00"
+        },
+        {
+          "title": "Former NFL quarterback hired to coach high school football team in Frankfort - WLOX",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTG9jNzMtbGJXcmpYLUhDQjNkUzJuODJHc3FvRmNqSHFMVjZVTGFmWmpFdUF6T3lNTHNDZHpNbVJ1OXBKOFJOUEFIOGJZeWFhaU50MEg4Q0ViZ012ejNjeHpUdDZFdnZ0S3RNdFB1WGFHZThXSUdjWHgyR256SHBtOUFnWmRwSGpKTmlxUktUUXBpcjBtbko3NVF2c1pWV2dQZTZjYkxsOTlaVmNVTGc?oc=5",
+          "published_at": "2026-12-18T16:16:29+00:00"
         },
         {
           "title": "Former NFL quarterback hired to coach high school football team in Frankfort - WKYT",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTDUxclY1S0M1Y1R3Nm16QmhLWWhIenZHSDhTXzJCSlNUdkpvWGQ4emJPMEk2MXFPdV9uNkhJcjFHZHlZMDBwcmdPNWFETG5pckk4djhya3pveVB4YVN6WU5hSklNcC04N0ZTU2pna3YwcUhkNERFeGh4NFNPWjQ2MmxsdzNRSHBBNFlXZE5xeExhTkF0UXFsblZpSGZGd2dYeGFubFNOWEwtMEZBVEE?oc=5",
-          "published_at": "2026-12-18T03:07:52+00:00"
-        },
-        {
-          "title": "Joe Burrow, Patrick Mahomes & 5 more key injury updates entering Friday NFL Week 15 - The Big Lead",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZDh4NlpfUTlBNUcwZ0dlZng0ckpWbmRqRVNrYWpMTUVpS0JFSk4tS1laT0l2M1NkVFo5Nlg2b3dJcjZ3bTZOYWhuaS1EOVlKTzhwb1JsMlduakVuVU8wcDhCWlMxb2Rma0pMWTZGZkZGcTZ1dHFZRzFLUUJYSUUwREVLVTFuWDVOMkkwaDFoczBhcW5ObFNVcFdTb1RlM1ZDeVE?oc=5",
-          "published_at": "2026-12-18T14:26:50+00:00"
+          "published_at": "2026-12-18T15:44:28+00:00"
         }
       ],
       "note": "Headlines are leads, not confirmed team news or P2 FORCE triggers."
@@ -99,9 +99,9 @@
       "status": "HEADLINES_UNVERIFIED",
       "articles": [
         {
-          "title": "An NHL goalie ejection? Islanders’ Semyon Varlamov tossed for slashing Nazem Kadri - The Athletic - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQTU2MExFWHZTYldoYWVhY1dET2ZuQ2hoSTZ0dVhmS0xseE8xaUtKOWlJNW5PM2FrZUluQ2c2c1NBbVprd1B0QVJjdkhoVXR4eWxzQk5HNFR0TVdkbFFrbTI1eG9jTTlvTkRNeGhCWUY1U190N3Y0WEdDVFNBVDZ3TEg5M2N3TEJlT2gyVERqQ2xseXFoSVZxWGRoc0NDYVJuenV4UnNMVnM4QQ?oc=5",
-          "published_at": "2026-12-17T06:08:29+00:00"
+          "title": "Practice Report: B’s Manage Injury Adversity, Prepare for Devils | Boston Bruins - NHL.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOakN6Mlk3MmpGbWtfQnp5Y1J4a2ZkMHhuSWZ4blFYa0FIcWxiREhKMnU5Vkt1WGJYX1N6amlvT0h3cE9zd1otVnpqejYwVEZBcXQxTkFzZzNLZFJFY0xGN3dXSXFhcEE4UnY2SnBIWmpLbGxYLUVPcHBRMUxrY0dBNHpyWHp4VWtSU0w0cHJWeXROY1ZlZUowVUdn?oc=5",
+          "published_at": "2026-12-18T19:54:44+00:00"
         },
         {
           "title": "Sabres vs. Canadiens | How to watch, lineup notes, and storylines - NHL.com",
@@ -109,9 +109,24 @@
           "published_at": "2026-12-18T13:59:34+00:00"
         },
         {
-          "title": "Projected Lineup: Dec. 17 at Boston | St. Louis Blues - NHL.com",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HdUc4WEhrRzJ4eXNlbDVoczlUWlRia3RCRkFZOVdtMEFrbVBhZ0xpTkhyN0xmUzdYZWlvOGU4ekE5a3pWSUMxRkRHM3E2ZFVOaUdpOExOMFdIcWZLUUQ5VkZTdzNETXl3V0pRdmVTTnlWZw?oc=5",
-          "published_at": "2026-12-17T23:16:20+00:00"
+          "title": "Stutzle’s mother reads Senators starting lineup before Global Series Germany - NHL.com",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZEZFeFhmQTBNQmtUdXdGUjFybFQ0NFhhUkJvX0NEMjJlN01NRFMzRW1ydWpIcU5kR004aXN1TzNmNHR0Y0ExdFg3emZuSVpvbFRzR0pWZlVmTHIweFAtU3N4Q28tVWZ3V1BpVDlIc1hzQi16YzVCT0hkYW4yNUYzRVBlRzlQVU9YQlJHV1M3V0VOempUVENXVHF4WXJhZThhaVdWSVh3?oc=5",
+          "published_at": "2026-12-18T21:35:42+00:00"
+        },
+        {
+          "title": "Canadiens at Sabres projected lineups - NHL.com",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLXUzV0lPLU0tU3ZaOUZaUF9GalRoTXBzcnRCNTBONXoxMkZqdlB3ZVJOTmh2RURzYmkteE9GVkR3dFBBVTFubHFmdjg2R2JSRkpxQjhGRUw3YjFiN2hNb1dDZWliWHQ2Q19IYmNZUGhVWF9PeTJCLUxacFNFQktDOGthZHlOM2RzZm5fcWZYcGZjQQ?oc=5",
+          "published_at": "2026-12-18T17:31:35+00:00"
+        },
+        {
+          "title": "Bruins at Devils projected lineups - NHL.com",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdEdpMTA0TURlMDVZQjhxVFowak5EeUZoRUp2aW1BZjJJdUE0WlNIdURtbm4wZTJzaldJdWZuelo5N0czTnV6djJaOE1LWVBzam1KRVZoNVNKTVBCR1E5VDd0bDR3VmpXNUdrbmFxQ2Z4dEItN0pvekNKREpTUGRSSWNXUWs5TkZyYjRkcTZqYw?oc=5",
+          "published_at": "2026-12-18T20:44:55+00:00"
+        },
+        {
+          "title": "Islanders at Golden Knights projected lineups - NHL.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ0ZJUmVKNVduSFUwNGZqRVgxTmhRZkhMbTBVNmNuRWtWQkZRRS1OQUhhVXlzY3pNNEgyU1R1ZWFMNVpXQk5WY2RqV2ZDZEp1bTdfVzdfZ3dsQUE1TGNUQ09IRVNEUWlfMDZQZk9WWHI0Tnoya0NkZUxsSWd6Z0I0ay1XRFZWTWVkUmVlZ09tbUE0M0RQaFJLR253?oc=5",
+          "published_at": "2026-12-18T20:36:53+00:00"
         },
         {
           "title": "Kraken at Penguins projected lineups - NHL.com",
@@ -122,21 +137,6 @@
           "title": "Predators at Rangers projected lineups - NHL.com",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLWdEaXZGdzU3RXY1TlBTellfUTk1Tmh0cGktSWlZUkZaaU00bm1TaEdiNUJUZG5qSWhhVl9UUWdJWFk0R0ZqVklsWnBsUFpra3UyUlVlUkJrazNZLUJ0Nk52b0hKVUNLTFBrQlc0UWpHMnNWZmhFaU4xNVFiMVhILTFURGNtdjhzSTBMeU5raldGb2xrNXc?oc=5",
           "published_at": "2026-12-18T17:01:39+00:00"
-        },
-        {
-          "title": "Red Wings at Flyers projected lineups - NHL.com",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOb2h4SUhTQzYyc1lJeUhDUlg1TldGUlJMNjZyUTYyNHpLZWtiVXoxeWRFV3NXcFkzLVVYU3VpaExoSFRpNmRuZnRZSTY0OGlseDFoR0IzY0tuOXZMSHZoTl9JZDhZUE53SHRMVEk3OHhPQkNHUmc0QkF6Wm9LSHRyOFN0bFJZRzVGWjdBczc5aHlxZUcxRFV3?oc=5",
-          "published_at": "2026-12-18T16:21:33+00:00"
-        },
-        {
-          "title": "Canadiens at Sabres projected lineups - NHL.com",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLXUzV0lPLU0tU3ZaOUZaUF9GalRoTXBzcnRCNTBONXoxMkZqdlB3ZVJOTmh2RURzYmkteE9GVkR3dFBBVTFubHFmdjg2R2JSRkpxQjhGRUw3YjFiN2hNb1dDZWliWHQ2Q19IYmNZUGhVWF9PeTJCLUxacFNFQktDOGthZHlOM2RzZm5fcWZYcGZjQQ?oc=5",
-          "published_at": "2026-12-18T17:31:35+00:00"
-        },
-        {
-          "title": "‘Not scared of making plays’ | Helenius heating up after early-season injury | Buffalo Sabres - NHL.com",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQllDOHZyZ1dEdTJCZldHUG9DdlpiZUtqSVF5b1hfMW41aHhxX3BfNjUxLVo3dVU0NG85VE1JZWtqSTk1R0JOdUMyM3h2dEZObGN4Nm1FZEFkeko4WHRCdXl4QmExQnl0dWlockFhX2luN0lvS05MNzg2MVRMaHRaVC1DWUNfaDNObmNJWTQ2Q28xbV9I?oc=5",
-          "published_at": "2026-12-17T18:55:37+00:00"
         }
       ],
       "note": "Headlines are leads, not confirmed team news or P2 FORCE triggers."
@@ -145,14 +145,24 @@
       "status": "HEADLINES_UNVERIFIED",
       "articles": [
         {
+          "title": "Alabama Football Injury Updates in Gasparilla Bowl vs. Cincinnati - Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQajY4RG01b0xQTUk3WjBKc0dQZ0lIZGtjUENONGlxa2VzZGpjY0lSLTM2N08tSmM0SjdMQ2g0TzZMT3J4dk96b241QkZjVmRjMzBqUXBWSXFJOVhBUmRHSTdQWXgyeDc5b3pSZmMyVWhJVmJWX0VlcURPMW9OMmIzdDRZcnVvamM3d01WYlRmM2RrSGlNSEt0clZTX2g4SUVSVld5Mg?oc=5",
+          "published_at": "2026-12-18T17:48:41+00:00"
+        },
+        {
+          "title": "Fantasy football Week 15 injury report: Pivots and contingency plans - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbTA2SnNIejNIWGgwWjFFNWV5R09ZZzRia1BRWG9uQXNxa1hEbXlLQW5Lczg3TzdJVm9CWmdLbFlpdEw4VzB5RU95MjF3TWpfSlRmSHI4aE9oODZZS0h3S1g0ZW94N25MVzFaWG1wY2hFY2RSWHNvTmFCMXRjcUNMUnZ4dXFna2RidDdVc2ZWYnQyMkdmT1F3bVhMN0M4R0RCUDZNeU9nTEtxSDQxUG9CekQ1RE11OG8?oc=5",
+          "published_at": "2026-12-18T14:03:00+00:00"
+        },
+        {
+          "title": "Fantasy Football Injury News: TJ Hockenson Hopes to Play Through Chest Injury, Subduing Jordan Addison - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYmtLRHZuQmxFdHVzZEN0bmE4N3hpQ1pSdUFscUVUNUxVeHU5UkNkbU9ocC1tb0V0c1RwS2RPMEdxRVZPRm1sRGoxWG5kcTVRMWhYdHBGUTZSaEZRU3RBLTYxbHRlNk5UMkJ1TUdKOExmSXVrMzlTcG8xM3hzNHBqeVNTU2p2TnAyQ3FuTExIaFo3UQ?oc=5",
+          "published_at": "2026-12-18T20:18:31+00:00"
+        },
+        {
           "title": "Need fantasy football lineup advice? Join our live Q&A, noon ET - ESPN",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMzVFNzU3VkNjaEI2cmRRSzJiaFRGRTVqTmZyVURDM1dzYmp4OEdRTFNWcU5QY3FRVTl5RXZDblBEZUxHdWl4MHB2eE45dkJCTFFXWE9HVkgwU2xuVFEwWFVSQWV2QlBlQXEtWkt2Ul9tTi16Vi1OOE9EcU5mbzhRc01oaDhsNVZlb1FwRVhuNlYwUko0S2F0TE9BOTVEVTlfS2hXZXhRVVlzdw?oc=5",
           "published_at": "2026-12-18T12:32:00+00:00"
-        },
-        {
-          "title": "Fantasy Football Injury Update: Mike Evans Facing Multi-Week Absence, Improving Stock for Keenan Allen - Sports Illustrated",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQ24wQ2o4aFQwLUdVSUxOczYwZzM0ZlU2dnYyNFc2dXVLc2daTzJrVmZwTm1FWFVoUmp4SkpscGNkalFUd3NXcjJMRmFraktLbEpHSE85RTBUUjhlVEt4bjRueG04NlI2czAzeFBjUFVzTkR1bm5qNE40M1IzaTRBLWZBMFgzbFh6UlRlcGdCREZLcDF6dXhmRko4RDJPdUNlTmtxTVdRVG12MlQ2QzVJaEhOQ0hGYkl2TlhKRGRDdUxwY3BTZkRURTk5bmt4VUt5RHg0TDdzd08?oc=5",
-          "published_at": "2026-12-18T15:43:53+00:00"
         },
         {
           "title": "Texas football injury update: Hollywood Smothers out for Longhorns vs. Boise State - Austin American-Statesman",
@@ -160,29 +170,19 @@
           "published_at": "2026-12-17T22:48:31+00:00"
         },
         {
-          "title": "Fantasy Football Start 'Em Sit 'Em: Justin Boone's Week 15 lineup advice - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQU9QLWNKeG0zZktsV0Z5U3gweFVYS1g4VXZQa092X3pjTkdIYkQxUC1ES0F3SkJJay04ZzdFdGpQdFFxWmR5am9LZWtpNHpDWndGWndwbkE0bC1sQjFScmVTcjJaVU5ZTDNqNGRKZV9JUWlnRW1SQVI2djFIVE1rZTROWERVbE1Xdk51bEJJZ21WdGhEQ3l3aEpJeTRhRmRjMzJuMmlQa1JXS0FGRjlmWVdGVzkzMThNakVXQi0ydDh0QQ?oc=5",
-          "published_at": "2026-12-18T16:33:14+00:00"
+          "title": "Mike Evans Injury Diagnosis Is Bad News For Fantasy Football Fans - The Spun",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPejZGZGdDTXFGZlg1TTUxbC1uWXU1UXhHQjdubE4tVmN1UUN0UVMwX1ZoYXlTTHR1U0dTQVhOWG5OV3RxVjJCR0EyUDhaOEJFR3BRTEU2TTM4MnpNdzVvNFdOYVpYcHlhWUdTU3gxVk43aU1GdXluNkk4TUpHdjRBZ0xfU21HLUp0RHNndXBxanpDVDg?oc=5",
+          "published_at": "2026-12-18T17:35:48+00:00"
         },
         {
-          "title": "Fantasy football rankings, projections, lineup advice, sleeper picks for Week 15 from proven model - CBS Sports",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSzZJWUxhUUVaSnpVb0JmOEZNZEJrbjNBMXJSSlFSOU11bU11WFluVnFacS1iaFhwQi1Id0hhalJGcUlWUkxZcjRTSVRickd6ZnlBVmZCaklGWjRHYUNRRnE1TFBIYjRKbTZLY3EtSUxnUFpJdEZQS0g3RXZ5MmpVZGNjRHl2TGJNTzV2TkdyUXJrbC1BTmJaZjdQT3JEeWNKRlZETEZoTEpFVnNmM2N3akIxU1F4UHFkY3JpRFQ5a09VZ2pRQVhRaF9ST2JpQkk?oc=5",
-          "published_at": "2026-12-18T15:36:22+00:00"
+          "title": "Fantasy Football IDP Start/Sit Lineup Advice: Week 15 (2026) - FantasyPros",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcXpQUU96OFNXNTVWdm5mRUpWME51RFNZT3FoYkxZV0cyOFpmc3BLZXM4RS1YR3NlTnJva1JoMlY4cnFKQ2FZOFhLQzV2UXhDNnJTbGVjQmVlaThvOTJTN2pHb3FZMDR0dWkwUlZPeXVFbzdnd21nbmQ0OEM1OXZNQlNraE90OGdxZ3QxbVJzSEwyR2k2ZjJSRmpR0gGfAUFVX3lxTE5vXzExRUxRWWhVRTVQTlVzdGFCXzBocjBLYlFGSEtMWGxUdW9IVU5YMGxzUTdBVHRHRGgwb0F4d1RLTDRuN05EVmozb3NNbHg5eGQwWmxha3d4UUJDMS0xRzdMeVlnbXRlOXl4S2tyZzhJX3VMcDBlbnFhb1pZeFhEUzgtM09HRDJBSHVDTlpYUnktcGJWckpfbXRvV2tDbw?oc=5",
+          "published_at": "2026-12-18T14:46:50+00:00"
         },
         {
-          "title": "Marseille handed suspended European ban, ordered to play behind closed doors - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSkdTRF9oR2tNaTNDMnBoMVp2TWkzN1FMd19VcXlnNlBMUjdIOFd2enU2VFR4LVlySFRHSEtPalhGZThqa09sRFIySU51Q0FocllubXlYbnM3am4xTHJyWTM0VVB1T3lCbWNvN3pYbXN1d0JqdGZuQmVwWDBGM0FlM1YwZ19qOWJ4Y0dkelBfYnFKSVZIM0JoTEZlTHdTZUNWVHRkdnB6eWhjcU9lMlN2YUs2UUVjb2EzeGJ4M3Nqcw?oc=5",
-          "published_at": "2026-12-18T14:39:09+00:00"
-        },
-        {
-          "title": "Chiefs injury report: Update on former Vols vs. Patriots - Vols Wire",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdUxJUU9Qc3hZUElHQW5TVzFWRVktcFhhZWJaY3dYdGhvSHNjWHlrUmMzWXZiTi1UWEY5MlRiU2xfMTBxTnh6eF84NHV6M1AwOGJUU0czMF9ZamdveTRiZDJkTUpEenVkQlVCR0Fhc05nTEJCcEtlZUxyZEdEUXpUY29tc3NUSFJtZVA0Z3dROHlIMk1Wc3FXckJqbTlrQ3RMS0pZaDBpSHcwVUNMZVVBX3VNTEFOeHNESFozSmNGNDM2R2hEc1Z4T3VMZmpaM0VnYmVqa0xDLUJfcTRmZUsxZm1McVY?oc=5",
-          "published_at": "2026-12-18T09:15:00+00:00"
-        },
-        {
-          "title": "49ers hoping for best on Mike Evans’ injury, thinking about Super Bowl after win in L.A. - The Athletic - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZGRNZ2J6eVhyY0J1ZGtOcDhtQnhqZnRHUXA4NGMtYV9DaGJ0Y2xOU2kwTDBmMFMzXzFyclluWUs1bzRWU3BhS28yMjlYZDhfMVloYmdrM0cxN241RlREM3hzd29Say1zdzZtbDF0dVhITk5HQ1cwNk5vZjB0QUU3VWl6NEVzeVhUc1ZRWUZqT2dkRW45SFZB?oc=5",
-          "published_at": "2026-12-18T14:14:44+00:00"
+          "title": "Texas Tech football gets huge Malcolm Simmons injury update after Thomas Castellanos news - ClutchPoints",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTFFkWVhOdkFtSmdkc0VPOFFra3oweXItLVRkcl85UjFUb0piaGktYWRZdmQ2bmJSR1dEdU9nQkRpV0VKS3UwTThXU3JIaVdvTk9sUkdRZThxOEdUZEpocjRfaGllVUg1TEh6NC1PQmc0bURUQU13WVh5NlAtX0FUdGt1VjhzdDdKd3BUTDRSbUs4NzNqWFB2N3dIbXMwVzRXM1d1SFhvRmZkX0hfUzVhVE42dTdFSi1kcDFNOWVVa1lIdnh5MVhZTlZpSTFmOVk?oc=5",
+          "published_at": "2026-12-18T20:11:41+00:00"
         }
       ],
       "note": "Headlines are leads, not confirmed team news or P2 FORCE triggers."
