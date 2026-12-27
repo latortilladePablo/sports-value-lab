@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-27T00:43:23.001699+00:00",
+  "checked_at_utc": "2026-12-27T07:11:06.018182+00:00",
   "method": "Google News RSS headline screening (unverified)",
   "sports": {
     "nba": {
@@ -12,19 +12,14 @@
           "published_at": "2026-12-26T18:00:00+00:00"
         },
         {
-          "title": "Knicks’ Landry Shamet gets injury update for Nets game - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN1dEVllhR1hjSWhEZ2ZhSE5GUkZ0V01YMkVxd1ZKTnJrbU0xVk5HRWpaVDcwOXlYT0Jtb1MwZkZWaU9NTm5VeXZyekRrNlcxOFVqR2RaR1RFdFFpZU9PVllCY3ZKMmNYalJqY1RYbkhJekw2eHNzMENYYzZoQ1A1WmY3a0s3Sk1NT1I2M2d3?oc=5",
-          "published_at": "2026-12-26T23:23:05+00:00"
+          "title": "Bulls' Caleb Wilson shakes off rust, adjusts to bench role in return from injury - ESPN",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMzBkZV9CZnpXTTBBV2xCcXVwcDFfdFcxZ1poYlJGUmxvX2Y0emkxbkRQTjRJUEdjRjExNHZFQm5sTmV2VHA3ZW83S3JaWnU0b2RyYU9yMkVqbHhzblF3OTJZZzFjMzhiVTBiWDFvMUxXS0RpVzhuRldKMEt6UE9xZW80YzVkOG1iOXpla1ppcjRSTUNTY2lDMXVxOEw?oc=5",
+          "published_at": "2026-12-27T05:08:00+00:00"
         },
         {
-          "title": "Tyler Herro (spine) removed from injury report - NBC Sports",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVlpRMzlWTHpvWUJXaHhfaUNNa1ZUeURNS3ktZ0IyeldmcEo5RjhfMzBNNWdkRHA2OHgycGJZdHJORy1xQU1xbnhHWWp6M2VkZGVpRFhNanZYVEQ1dzF3Q3pkWGRkVlRIUERXdGpRVGp2eURDX1ZpWTVuZ2lHYmR5OFZ1WWN4UGtFYy1pWVFVM2c1T2dNdlNBbTdiZWRTTng3TG1veGxYX2RidEtnVURqWE5R?oc=5",
-          "published_at": "2026-12-26T23:01:04+00:00"
-        },
-        {
-          "title": "Victor Wembanyama Injury: Doubtful for Sunday - RotoWire",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ3VuSmxyWXRLZmh1NzgyeHJQOHhPaDhHWmxkb3B1S01PSG1pem04QXRkTHNqM2hxUXNMWWFxRWE1STRXdEJLZTFPNE1TSEozU1c1YWFselBpMjlhYWp4ZVVNQTcxUzI0MmhmUEhBR25YYVc3TURLRjF6bmVNUFFxLTVtMGs5aHFLQkFwRW1BZVM2SFVWOERYSElEVW9yQQ?oc=5",
-          "published_at": "2026-12-26T22:44:17+00:00"
+          "title": "NBA Injury Updates: Peterson, Banchero Near Returns; Mathurin Available - BVM Sports",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYVpSRHI5V1FOcFpocjNwbDZPdWdsVi0tS1hucEROb1h1b0FBTW9SRmJGMTV5V2hfMXRSZW50S0F1cGFoQmREOV85MHNDWnJaeUhxR3V3X2dOR0E0cndQUDFWNk9qYmt6RE15WnduN3FQUU4tTzJpcG8xUXlKYVVyM3ZVZVZXd0lkcGtTMk5tVlJfb0l4ZDlUNWJhX3ZpbEktM1A0VA?oc=5",
+          "published_at": "2026-12-27T03:17:33+00:00"
         },
         {
           "title": "What Josh Giddey expects from Caleb Wilson’s return from hand injury - Yahoo Sports",
@@ -32,19 +27,24 @@
           "published_at": "2026-12-26T22:30:10+00:00"
         },
         {
-          "title": "Fantasy basketball adds and NBA bets: Vucevic, Flemings stand out on Saturday - ESPN",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaTBhQmRDOExfZzBsLVJHdzZGN1BtZ2hVWm84c2JnSDI4U09OUF9zSHFpZHpCYXJvNlA2RHpNbjJlRlQwZ2x5SmRtZUp1a0hmZXJLZUNxZG42Qkt2emFFWGVrRGRkT2lzUUgwdF9EV1dYcTBidXQxaHRmUnFzMGlsNHVUbkhBdThIeXNvY2Q1aXBmVTlZTTRCRUxBRTZnUm9KWVI1Q0IyV011VjA?oc=5",
-          "published_at": "2026-12-26T17:10:00+00:00"
+          "title": "Jazz rookie G Darryn Peterson (adductor) out at least 1 more week - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNGx3WGpkeVhNT0ZXNVBMVG41SHA4bXhTTUVhbE9md0Y0UXNWVWx0Z0g1T0syVllnR0pyZ2ZOVks2X1NnQ0hSdG9mZkdzWDdxSFNnQTFfWk9WWlBhdVRqT1hvNDFINGMwbXlHOWl6U2dvUVNYcHlhREY3RExzcVYtQnFWbHF5Y2NnTGZIQTRqX3VZSGtGWGlYUnloVENfblpQTUxqdFlNc1otZS1X?oc=5",
+          "published_at": "2026-12-27T03:47:24+00:00"
         },
         {
-          "title": "Nate Ament News: Absent from injury report - RotoWire",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY0x2MHMxYXFLOEVvUktuSV9zelFKSWJsX01mWHptUjB5M01VTjl1dHR5c1lTZDFyWTlJVnFzLUt6TlNfZ2h0RUZPYS1Cd2dwT3B6eHdTQ3BreDFaanJ6ejItekJ5LUkzaHR0RVpVNU9Qc1R2eFBYM1BUTHliN21YSDVMdFhQc2RHWU9ialNPczIwb0VDOE1wYjlB?oc=5",
-          "published_at": "2026-12-26T22:27:11+00:00"
+          "title": "Luka Doncic Listed as Doubtful for Sunday - NBA News | Fantasy Basketball - RotoBaller",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSFBva21zWjNGQUQyMzlQRTExNTNaTzlEZS1xM1owXzVyUHFSOU9PRnR5a21SaEtCeG5MY21ROXVFOE1BdUc1VFJ5RkVfTjI2VXhlUldYTlROTmw5SkZsUGY4UzdLcFB4XzU2T0ZWQUk2UmkxUVFCWHM5bkswdHYxaHVEMGdsNmF3b1ZfOF9Bekk1dw?oc=5",
+          "published_at": "2026-12-27T01:37:12+00:00"
         },
         {
-          "title": "Jaime Jaquez Jr. (ankle) remains out vs. Orlando - NBC Sports",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXR5VncyRXpPY3Z0NTJKVXF4N09naFoyZmlYbUZfWDVwNWJuaVpOQ084VERlQTdhR0ZpVGxyanhqUlJ6bVl0M2RvNjBneUdKMW9MSHQ5LWYxbVRMbl81YVVzamNuVE5OUnNOdHV3aDRGTnlabkFCMWFONEZ0enMxeE9lbl9FNHJoQTA5RXNkR3ViYWd3Q2h1MGNLTkNWQ3FyLUIyWEpUNGZmZWhpSEw2OE5R?oc=5",
-          "published_at": "2026-12-26T23:05:55+00:00"
+          "title": "Pascal Siakam News: Dishes out season-high eight assists - RotoWire",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmo5T01ZTXBpM19JbEs2MUV6bzY4Z3JtWTA1bjgwOFA0TVQwRlRPZ3l1aXpDZTJXVW9zeHVCak1OblJtZjhsUVJ0N3VFZFVuTGtLcDJuYzgtWVA0VUFmM0xPYmQwdHFMNW1SRmVfNG1zLWU0LW8wM2F5WkFvQnlMc0FzY3JTSVd2OUxzVUN3OWdwNlM1bUNtdERGVll6NzRUd2JzQVpHeTdjeFpa?oc=5",
+          "published_at": "2026-12-27T03:33:15+00:00"
+        },
+        {
+          "title": "Shai Gilgeous-Alexander Out Sunday Against Houston - NBA News | Fantasy Basketball - RotoBaller",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVnk1YUk4RTRuMHFhT3d6dzNpbVFSZUZ1Q3k0U09WZTE2WUI4QzRiMklDTm1ibWJxUUthLW91dHczbTREdWFieXBjdTZtZDZaNEdFTElyZVB5VThESUQ1R2FxVUd4WEY1MHVXcVF4SFpGVkJNbkFLOGRKb2w4NkRXWHJnekNzSUtwVDItM0RKX0s4QVdGVURpU2RhVVVXdw?oc=5",
+          "published_at": "2026-12-27T01:13:21+00:00"
         }
       ],
       "note": "Headlines are leads, not confirmed team news or P2 FORCE triggers."
@@ -68,6 +68,11 @@
           "published_at": "2026-12-26T21:22:09+00:00"
         },
         {
+          "title": "Which NFL games could be affected by the weather this weekend? Week 16 forecast for Dec. 26 and 27 - Diario AS",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZHY2QWpDUklMMDJ6NWwxLWY5QXVXZFNhbHczQ1dIRnU4THpEeWFDREp2UXRqZV9KMHZITWpmejI5RXJNN0JhNGpKdEZldlljYU1CYWM1bnZOUGlCRjgzQTlhQXYxSTZNV2RqT2hLSHpBVnVmRFlnVElJZFhydTdGaEZ6eHJEbXhrdVdaTGxLSklZMjNoVHQzX0UweHpfckxuM0s1YmRfUjF6M2xyV2lYNG5oOGtxZ0RxN1lHdk5XUzgtRnZaLWVPVdIB3AFBVV95cUxQU1hyUkN5WWtWRjlNRUFuTnd5b185ODRhS2xqTEJ3eGdCS3B2OXFZYThBaGVKUmtUSEdqUS0zYkdlZk15Mm5INzVyQnJIWUN2NndDZjh4UklRT1pRZUJXSG00YmpXRUtaUjRYQ0tMNUZHY1k3N1ZYQjZ4ZWpMOWpmVUdsdnhKaUNGeG5va1RrcG5hbHg3RzlqNzZHMjJPVlp3SnVkSkdtTDlXT3dpVTNUMGhHYURFdTJtMnBzSlNiRFlMQkJyakkyeUFDdXowdjlKeUhmd2VYUndOMVpY?oc=5",
+          "published_at": "2026-12-26T16:43:48+00:00"
+        },
+        {
           "title": "NFL Weather Report: Weekly Game Forecasts (Wind, Rain/Snow) - BetMGM US",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOREpkQ0RDandTQUlLdm9LVjZZalFSSnFhTjd3RGRXVS1OTHhLbG9RdUVyVlUtZTViNGs3eTZSVXhEWnJvYUp2YzVDYWpOaks0TTk0QUhFMlFnSmlLWkRBOHAydDQ1N1hIaTNEcXpDMXFPVnVQWC1lb1hndTJCRDBjTlhVMnh5bWVWbm83Vnczdl9iOVoxdVJOc2dodm5PenZCS2c4RDA2cw?oc=5",
           "published_at": "2026-12-26T18:35:48+00:00"
@@ -83,14 +88,9 @@
           "published_at": "2026-12-26T20:05:00+00:00"
         },
         {
-          "title": "NFL Inactive Report - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwbXBsYXdrcVRIUjhFZ3F0OHBqMzlrVDZuS1BmTlBfNjI1RERIRXlpQ2pXVGxQdm0wYm1iZE5JbDNuZ3lZcGpOR1FFUlNGS3E5R19Bb3czdDM1MTRkeDJVY0pxOEtsRnhybmF0MXRkSXhKX05tczRMaU1oVmI?oc=5",
-          "published_at": "2026-12-26T20:05:34+00:00"
-        },
-        {
-          "title": "Joe Mixon's mysterious previous foot injury is 'similar' to avascular necrosis, Seahawks GM John Schneider says - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQSTFSRk10NFBJRm1wYkstcndPYl90TVJ4RktzVkk5a2Zqa3JRc3JQMThNc29qcXpBNVo1RjVzNXdoTEtsU1EyX3BnXzFKRDA3NVpUdXNfMUlvZFVEWlpSQk1DakI5d3pYWXJMaHhRcWJwd0FiSm1td1ptc283UER1SnlBWmdCZGEtUEJqbFpJRWxjWWtQRFVaU0Fqdk1FS0YyUTVON0tPcmM2VDlaZXZxekpTQ0V4VFVneVhmU2gwZ01iV1ZpUWdMM1l0cVRZRW9xMXlCNnNFVUZJdlM0OTlsYlJXR3ZhbnFpbW1paElQZXR0STVLTG9Mbm5DcXAxc25KNUxj?oc=5",
-          "published_at": "2026-12-26T23:22:29+00:00"
+          "title": "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals - ESPN",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pV3V4TkxjVUUxTzNGaU1oYndPeHo3UWgxOVNwb0xtWjNRMlZnZVBRd0RIVnBMV1pZQVZGR1Y5ZnBYMmk1RlZwR0EtS3lxMEFEdFBIRjNTZXl2Z3VUbkt5Qm1ISTFRZktHa3ZyLXl2bWlta2NBcEJydUVHQ1hEdw?oc=5",
+          "published_at": "2026-12-27T00:53:00+00:00"
         }
       ],
       "note": "Headlines are leads, not confirmed team news or P2 FORCE triggers."
@@ -98,6 +98,11 @@
     "nhl": {
       "status": "HEADLINES_UNVERIFIED",
       "articles": [
+        {
+          "title": "Sharks wear helmet decals to honor late goalie Niemi - NHL.com",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd3NCcnFSME9nU2UwME1BbG53Rk44bVc4enpMNG9QZXUyajRzMDk1RlhESkhTcER0VTg0R0p0SUxENHBVSzEyVlM0N3A1X1F2MV9ReDh5VzUxZGVDYldZOVFRUVg1cHlZQVhFN0NWMlN3YV85bGxoaGhEX29VMzl5bUV1cGJFU0Y4RU91Ng?oc=5",
+          "published_at": "2026-12-27T05:54:09+00:00"
+        },
         {
           "title": "Kane expected to return from lower-body injury for Blackhawks on Sunday - NHL.com",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLTZDQXN1V0I4WHZCVWoyS1BOWGU0SGxKeDJ6QmIwYUJSVU1rb09JVExyNllPUUIwRjRINHlwTDFwZ2xuQXJPUE5vOEVPaEdObGJmQ04xMFdicWNkdldNNmsweThpVl9fcHpvRzBVcUsybzJ2LWdaVWdDdzB3WFZ0RFdEeTlDTlMxZzlCejV4bmxrYVR0ODJ4MDVvOGtYR0U?oc=5",
@@ -114,14 +119,14 @@
           "published_at": "2026-12-26T20:37:56+00:00"
         },
         {
-          "title": "Glass Out with Upper Body Injury | INJURY REPORT - NHL.com",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVXk5VzNGaUJRQU16OEZ6S3UweHhWZGNjSVBmQ1dMemRHbkZEVTdpTlNkTVR2d3BkRmtsSTBHUnRsdXZwM3ZVVGtHblVRZTBGMDJhY21OMm11SXZsS1UxTFp1dlRteENHQjNVZk5Md1VTVlBReEZySjF1YUxIVzQ5TmxDSm9pbmlI?oc=5",
-          "published_at": "2026-12-26T19:40:38+00:00"
-        },
-        {
           "title": "Golden Knights at Sharks projected lineups - NHL.com",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaWZPSkRHSDhxbGpST3UzX2FMNFU3aGxUZm0zRGN2ZFNYekdHMDZIWVhyY3pHbzFvQ1F6czVxN2tWOWxvRFg4UmdqY1Zqdm1mcE00LUlMcWNUdGpaWTlzWkVFd3pwN0ZoSHNWWWxVLVFSOEliM091ZGZ5b0VwdHQ2YTRQYVNFbVJ2Yk5YOG0tODVtbmo3X3c?oc=5",
           "published_at": "2026-12-26T20:44:40+00:00"
+        },
+        {
+          "title": "Glass Out with Upper Body Injury | INJURY REPORT - NHL.com",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6U3JMTHRraFRqdTlQZnI5RnpZSTJxdnNLcmwyVmV2YVdrVHZJMkRIajVEV3AzT3R2OXZwTEZyRG9sV2xGUFZaZm0xcWhqbmZyZDBBMjA2bEpqRkxmT3R1MFdiMEpOMGdjMjVvdg?oc=5",
+          "published_at": "2026-12-26T18:45:13+00:00"
         },
         {
           "title": "Sabres vs. Devils | How to watch, lineup notes, and storylines - NHL.com",
@@ -129,14 +134,9 @@
           "published_at": "2026-12-26T14:37:01+00:00"
         },
         {
-          "title": "Maple Leafs at Canadiens projected lineups - NHL.com",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUUIwVnl3dzBiNWpVMC1nUlZaRjh1VjBPMTE0Y1k0bHRIcXZqaUd3NmtzajhCZVV0M01GVHVjbGs0aEpwakk4QXFpam5pS09Jb01WY1pSUGxtVWtkY1BMUEtCaElsU2ZoaEltUE5WT3VpSURMYXRQbHBfZEJ5X01Pa0Q4aWJHb0dDcTc2ZmdqdmYzeFBWaUsxMw?oc=5",
-          "published_at": "2026-12-26T18:36:47+00:00"
-        },
-        {
-          "title": "Lightning at Panthers projected lineups - NHL.com",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb21WSC1WTGJlYTFCYTlVWHI3R2tFeFFLclNweUJ1TGRRNlppLTRsaG1McFBpUW8yeldwY296N0N1eUFvaTdzQ0hOWXR2clRUalNKdTJEamZQMlRmWkhObGRqb0RCWkZ6Y3I4QTY5cDY0bS1sSW41b0UyRk1RQzluRFlGLU4xUUhfUmVCTVhCWXhLTzlLeWc?oc=5",
-          "published_at": "2026-12-26T16:44:34+00:00"
+          "title": "Mammoth at Kings projected lineups - NHL.com",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT2tZVGJGbU1BLUMyd1hNd2o2dGJuakdVN01UdG1pQkZaSExFQmI2RnhGOGw2Ukl6bGtxNWhkUnhvSjlEMDhULUZEVjBJalppRVlHc2ROS0tTUkd5eFpxakR1cXJpV2JKbDUwZ0xfODVfeXIyRjBNY3Y3MkhTZmN3LUpiZW1TeUJBTjQ4VzRR?oc=5",
+          "published_at": "2026-12-26T21:32:40+00:00"
         }
       ],
       "note": "Headlines are leads, not confirmed team news or P2 FORCE triggers."
@@ -165,6 +165,11 @@
           "published_at": "2026-12-26T17:44:00+00:00"
         },
         {
+          "title": "Injury report: Two South Carolina contributors limited in bowl practice - On3",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd3gzcUl3TWpuaEN5V0pudTRtR204LXZ5MUxMT1dyTFNVZ3hHa0JpRWdJZUFBNFZ3OFNOTVVKS29CckllWEEwZHBqQVdfVlhySmQ0SjZXTDhYYXdvbzV5b29Da3RKY1phVEU5UVdqUGY4YnpZV0hrS1N1Ti1ZNmhGZTM1dm9fMjB5UjNlb0hxOGtuSTdhbWVBV3RiVDZva25peGY4SFVGQUlLeW1NQmRmU1J1Sm9UMlBCcG9YamlUdGdveWZKc0E?oc=5",
+          "published_at": "2026-12-27T02:09:40+00:00"
+        },
+        {
           "title": "Georgia football vs BYU: How to watch, game odds, injury update, predictions - Dawn of the Dawg",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcElHalFoTURrc3hUVUVwUnRuQjRSZ0VIZHpjQ0piZURXWFVsOWNZOEgwSml6eWctbVV5ZzdFTGVzeEw1alV6X1VhSnk2SkVKRUY0OVc2YzdFaWRZX3VGNWNOdkZZcUVkNkVBbk9mam1CT1BCYnUwWG9qd0ZucE55VGhQb2M2TWliYjluY1M1SWcxM1JDV2dPcUh0SFZSX28?oc=5",
           "published_at": "2026-12-26T12:00:00+00:00"
@@ -172,17 +177,12 @@
         {
           "title": "Blackhawks’ Bowen Byram remains uncertain about return to lineup - The New York Times",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNODhpWE01SWZndTVEejlVMFFUTlBlSk1neHg4TWlHbncteWxMSUl2dVRxZUpveXhnX3FQMFA3WmE5RW95WnFCLVdyZFMwTDk0bVUzYi0yWHJ2UkJSZXo3U2RNZ211eFRzTUE4VkdybjAwRmw5akdXQkRQZ2s1MHRJLXY5WWFtMHpPLU1zTFZfcE9tQ0xCYXV6cURGcFY?oc=5",
-          "published_at": "2026-12-26T22:04:25+00:00"
+          "published_at": "2026-12-26T22:52:14+00:00"
         },
         {
-          "title": "Frank Ammirante's Fantasy Football Lineup Picks: Week 16 Sleepers, Busts (2026) - RotoBaller",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR0Fva1pObWZrR2xlWlBoZlJIRFBjazJRTHFwYkpRTm9vaFo4cnBWc2tyM280STZyc0ZDNEpyVFRRLTBOMzRZU0RHMkwycWowVkNNaWpGV3lmeGdrRjBJSC01d2VFQW1Pc0FfZUxRbkRBeFAxRk5KSnVYdm1PcGdvWFdDR1hZMjY2aDBzYThHeXF4RGpzWlVQMWFhVk9CMzhEUG5qNHM3NWFpenByTnc?oc=5",
-          "published_at": "2026-12-26T15:01:00+00:00"
-        },
-        {
-          "title": "Trent Pearman provides injury update ahead of Pop-Tarts Bowl - TigerNet",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbXBwZ2R6UkJhVld6VzJIdi12RF9Bc19EWmtYWVpvR2tiSlpLRFI1Ni1qWWtPaUZ0T0dGMHloOVh0VEthaWt4akZQX0FuYzF0VlBaT2o0TkFsbldVYTNTMzYyQk9RbVFPVzVkSGdzQVAyZkVGYUdiSmNoRlRPYlRvaDFlVU4zckM4ZHJpUFhpdHNPMndfSGNWczBUSnRwSGtoVHN1ZjRoVnhTT1ZCaGYtVUNjUQ?oc=5",
-          "published_at": "2026-12-26T14:09:29+00:00"
+          "title": "Caleb Hawkins back from injury, ready for Oklahoma State football bowl game vs Clemson - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTXJZNU1FM2xDNjNNRnlpVWZjTTNTZmxmRU5Fc2k4QkFzbVB1WmVJYWUyYXNGeDRKbDFkUEZkdU5qbzFaVzQ1Vnp2eXh2VTZUMXd0NWg1X1VIOUE2Tkh6OTFXRHdvaGVYU2FKR0NQbVNzUVFXMjRzejYyeFdsdHZ1N1hBNW9KSUZXS1hZeGFGYWdrTDVqSHpkVFNSeVE4dw?oc=5",
+          "published_at": "2026-12-26T18:23:01+00:00"
         }
       ],
       "note": "Headlines are leads, not confirmed team news or P2 FORCE triggers."
